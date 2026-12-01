@@ -81,33 +81,5 @@
 			x: 5.0d
 			y: 0.0d
 		}
-		{
-			dependencies: [
-				"1000000000000007"
-			]
-			icon: {
-				id: "minecraft:spyglass"
-			}
-			id: "1000000000000008"
-			rewards: [
-				{
-					count: 16
-					id: "100000000000000F"
-					item: {
-						count: 1
-						id: "minecraft:torch"
-					}
-					type: "item"
-				}
-			]
-			tasks: [
-				{
-					id: "1000000000000010"
-					type: "checkmark"
-				}
-			]
-			x: 7.5d
-			y: 0.0d
-		}
 	]
 }

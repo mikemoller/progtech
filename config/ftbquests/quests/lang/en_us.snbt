@@ -1,6 +1,6 @@
 {
 	chapter.1000000000000004.subtitle: [
-		"Read these 4 quick cards before diving in!"
+		"Read these 3 quick cards before diving in!"
 	]
 	chapter.1000000000000004.title: "Welcome to ProgTech"
 	chapter.1000000000000011.subtitle: [
@@ -64,15 +64,6 @@
 	]
 	quest.1000000000000007.quest_subtitle: "Watch your factory come alive"
 	quest.1000000000000007.title: "Visible Logistics \\& Ore Curve"
-	quest.1000000000000008.quest_desc: [
-		"Two shaders are bundled client-side:"
-		"- &aStrong PCs:&r Complementary Reimagined (set RP Support = Basic for Sphax!)"
-		"- &eGTX 1060 / Ryzen 5 1500X:&r MakeUp Ultra Fast (Performance preset, Shadows Low/Off, Render 8, Sim 6-8, Sphax 32x)."
-		""
-		"Keep Flywheel ON — &bColorwheel&r bridges Create 6 + Iris automatically."
-	]
-	quest.1000000000000008.quest_subtitle: "Preset notes for every PC"
-	quest.1000000000000008.title: "Shaders, Sphax \\& Performance"
 	quest.1000000000000012.quest_desc: [
 		"Silent Gear replaces vanilla tools and Mekanism Tools throughout the entire pack."
 		"Craft a &eBlueprint Package&r to start crafting repairable, upgradable tools part-by-part."

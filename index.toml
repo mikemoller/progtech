@@ -26,7 +26,7 @@ hash = "8107885d8bf6e6b432221c471c9fdf020f4b9344387d7147d0ea4c7660f07aaa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_welcome.snbt"
-hash = "de0304599b522a4192489d61a335329359793483ff416c747866f00c1b49157a"
+hash = "e1c652792bdc246ec64c9da8b96d6fd4af7d7af4b02475dc2147354afdb2a9e0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_tier0_primitive.snbt"
@@ -62,7 +62,7 @@ hash = "15f51b3a910a14d33feab1f5336f37f86038f897342bc1343593e321d5fe9a32"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "32668de8a1c1a6c087b3c5124f772c693d7c2c851462ce1c759a231790582f6c"
+hash = "8550b6b0258f35e62b3011bfbdcafa5a0cbb2a77a9e6cbe5620136cea17a6996"
 
 [[files]]
 file = "defaultconfigs/ftbchunks-world.snbt"
@@ -127,6 +127,10 @@ hash = "b70356b8984611afc2a7bf2c002e575af52cbb65aa9b7b3c0a88b9043c5a4326"
 [[files]]
 file = "kubejs/server_scripts/03_ore_processing_curve.js"
 hash = "d71c153b7b84f3073d05e0b591ca142fdb690c10d9207d762cbb598253013476"
+
+[[files]]
+file = "kubejs/server_scripts/04_first_join_quests.js"
+hash = "95d0559ca575cb4d05ec561535e56c72166a981052971126c511a5342a43f5ba"
 
 [[files]]
 file = "kubejs/startup_scripts/progtech_items.js"
