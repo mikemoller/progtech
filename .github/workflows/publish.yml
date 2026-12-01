@@ -26,6 +26,7 @@ jobs:
         uses: actions/setup-go@v5
         with:
           go-version: "1.23"
+          cache: false
 
       - name: Install packwiz
         run: go install github.com/packwiz/packwiz@latest
@@ -33,7 +34,7 @@ jobs:
       - name: Build 32x and 64x packwiz trees
         run: |
           set -euo pipefail
-          mkdir -p dist/32x dist/64x dist/mrpacks
+          mkdir -p dist/32x dist/64x mrpacks
 
           VERSION=$(grep '^version =' pack.toml | head -n1 | sed -E 's/version = "(.*)"/\1/')
           COMMIT_SHORT=$(git rev-parse --short HEAD)
@@ -81,8 +82,8 @@ jobs:
           rm -f dist/32x/.packwizignore dist/64x/.packwizignore
 
           if [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
-            (cd dist/32x && packwiz modrinth export -o "../mrpacks/ProgTech-${VERSION}-32x.mrpack")
-            (cd dist/64x && packwiz modrinth export -o "../mrpacks/ProgTech-${VERSION}-64x.mrpack")
+            (cd dist/32x && packwiz -y modrinth export -o "../../mrpacks/ProgTech-${VERSION}-32x.mrpack")
+            (cd dist/64x && packwiz -y modrinth export -o "../../mrpacks/ProgTech-${VERSION}-64x.mrpack")
           fi
 
       - name: Upload Pages artifact
@@ -95,7 +96,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           generate_release_notes: true
-          files: dist/mrpacks/*.mrpack
+          files: mrpacks/*.mrpack
 
   deploy:
     needs: build
