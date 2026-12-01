@@ -1,0 +1,113 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "00_welcome"
+	group: "1000000000000001"
+	icon: {
+		id: "create:wrench"
+	}
+	id: "1000000000000004"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:written_book"
+			}
+			id: "1000000000000005"
+			shape: "hexagon"
+			size: 1.3d
+			rewards: [
+				{
+					id: "1000000000000009"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000000A"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1000000000000005"
+			]
+			icon: {
+				id: "progtech:nether_structure_blueprint"
+			}
+			id: "1000000000000006"
+			rewards: [
+				{
+					id: "100000000000000B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000000C"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1000000000000006"
+			]
+			icon: {
+				id: "mekanism:raw_osmium"
+			}
+			id: "1000000000000007"
+			rewards: [
+				{
+					id: "100000000000000D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000000E"
+					type: "checkmark"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1000000000000007"
+			]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "1000000000000008"
+			rewards: [
+				{
+					count: 16
+					id: "100000000000000F"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000010"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,13 @@
+# Packwiz exports & local build artifacts
+*.mrpack
+*.zip
+dist/
+server-export/
+client-export/
+.tools/
+.agents/
+.claude/
+skills-lock.json
+*.log
+.DS_Store
+Thumbs.db

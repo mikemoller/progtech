@@ -1,0 +1,15 @@
+# ProgTech FTB Chunks World Configuration
+# Claims are open early for base protection; force-loading starts at 0
+# and unlocks automatically per tier via FTB Quests (0 -> 6 -> 12 -> 20 -> 36).
+{
+	# Allow claiming from Tier 0 so all 3 players can claim base + outposts
+	max_claimed_chunks: 120
+	# Base force-loaded chunks starts at 0 in Tier 0-1; unlocked per tier via FTB Quests
+	max_force_loaded_chunks: 0
+	# Shared FTB Team pool (not separate per-player pools that could triple-load factories)
+	force_load_mode: "default"
+	chunk_load_offline: false
+	fake_players: true
+	disable_protection: false
+	require_ally_for_fake_players: false
+}

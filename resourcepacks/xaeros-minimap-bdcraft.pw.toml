@@ -1,0 +1,13 @@
+name = "Xaero's Minimap BDCraft"
+filename = "[512x - 32x] Xaeros Minimap BDCraft - 1.20-1.21.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "d740e95065e3aee7c6255abc63f3969a937af971"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7363562
+project-id = 1406373

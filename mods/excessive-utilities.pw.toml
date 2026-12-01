@@ -1,0 +1,13 @@
+name = "Excessive Utilities"
+filename = "excessive-utilities-1.21.1-1.12.0-build.77.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zI2FlF4Q/versions/bekfrB2h/excessive-utilities-1.21.1-1.12.0-build.77.jar"
+hash-format = "sha512"
+hash = "cf07e581d80bd788f7aa8ea02de4a287d64ec3ea95ad102978b095f31014675be071daee45aaac9dd4e140a3cf97a0a2f58294bdf5e0f8ad889c547fd5f76047"
+
+[update]
+[update.modrinth]
+mod-id = "zI2FlF4Q"
+version = "bekfrB2h"

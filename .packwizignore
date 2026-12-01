@@ -1,0 +1,27 @@
+# Ignore repo docs, CI, helper scripts, and variant sources from Minecraft instance sync
+.git
+.git/**
+.github
+.github/**
+.agents
+.agents/**
+.claude
+.claude/**
+skills-lock.json
+.gitignore
+.packwizignore
+DESIGN.md
+README.md
+variants
+variants/**
+scripts
+scripts/**
+dist
+dist/**
+server-export
+server-export/**
+client-export
+client-export/**
+*.mrpack
+*.zip
+*.log

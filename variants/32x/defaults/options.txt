@@ -1,0 +1,8 @@
+renderDistance:8
+simulationDistance:6
+entityDistanceScaling:0.75
+graphicsMode:1
+particles:1
+maxFps:120
+resourcePacks:["vanilla","mod_resources","file/PureBDcraft  32x MC121.zip","file/[32x] Actually Additions BDCraft - 1.21.zip","file/[32x] CC Tweaked BDCraft - 1.21.zip","file/[32x] Create 6 BDCraft - 1.21.zip","file/[32x] Mekanism BDCraft - 1.21.zip","file/[32x] Mekanism Generators BDCraft - 1.20-1.21.zip","file/[32x] Patchouli BDCraft - 1.20-1.21.zip","file/[32x] Refined Storage BDCraft - 1.21.zip","file/[512x - 32x] AppleSkin BDCraft - 1.20-1.21.zip","file/[512x - 32x] Curios BDCraft - 1.20-1.21.zip","file/[512x - 32x] JEI BDCraft - 1.20-1.21.zip","file/[512x - 32x] Xaeros Minimap BDCraft - 1.20-1.21.zip"]
+incompatibleResourcePacks:[]

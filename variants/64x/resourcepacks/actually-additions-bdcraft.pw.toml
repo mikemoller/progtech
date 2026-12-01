@@ -1,0 +1,13 @@
+name = "Actually Additions BDCraft"
+filename = "[64x] Actually Additions BDCraft - 1.21.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "d6ca6b7f5aecbcd7ffc252ac7b480d9a49f104db"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8847831
+project-id = 1406417

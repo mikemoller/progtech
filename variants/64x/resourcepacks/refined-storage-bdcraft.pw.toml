@@ -1,0 +1,13 @@
+name = "Refined Storage BDCraft"
+filename = "[64x] Refined Storage BDCraft - 1.21.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "927c17910a452a2af49313f31cbe18a3f22e85d5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7456770
+project-id = 1428799

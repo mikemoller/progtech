@@ -1,0 +1,30 @@
+{
+  "material": [
+    "copper",
+    "iron",
+    "gold",
+    "tin",
+    "lead",
+    "osmium",
+    "uranium",
+    "steel",
+    "bronze",
+    "brass",
+    "zinc",
+    "silver",
+    "electrum",
+    "obsidian",
+    "refined_obsidian",
+    "refined_glowstone",
+    "charcoal",
+    "coal",
+    "diamond",
+    "emerald",
+    "lapis",
+    "quartz",
+    "redstone",
+    "sulfur",
+    "fluorite",
+    "salt"
+  ]
+}

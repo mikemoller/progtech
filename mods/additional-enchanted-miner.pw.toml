@@ -1,0 +1,13 @@
+name = "Additional Enchanted Miner"
+filename = "AdditionalEnchantedMiner-1.21.1-neoforge-21.1.170.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jhxX1zVW/versions/vlvu5FZm/AdditionalEnchantedMiner-1.21.1-neoforge-21.1.170.jar"
+hash-format = "sha512"
+hash = "05b4cc6024b7ca34166d8fe0ad3847f65f5200c6c5c255714f80fa3923e5470dcd5f372595ab420d616aa8423f62e2b446d9f6664493648dca6b71545d492159"
+
+[update]
+[update.modrinth]
+mod-id = "jhxX1zVW"
+version = "vlvu5FZm"

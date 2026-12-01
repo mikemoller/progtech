@@ -1,0 +1,16 @@
+{
+	chapter_groups: [
+		{
+			id: "1000000000000001"
+			title: "Getting Started"
+		}
+		{
+			id: "1000000000000002"
+			title: "Main Progression (Tiers 0-5)"
+		}
+		{
+			id: "1000000000000003"
+			title: "Co-op Raids \\& Capstone"
+		}
+	]
+}

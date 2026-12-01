@@ -1,0 +1,13 @@
+name = "CC: Tweaked BDCraft"
+filename = "[32x] CC Tweaked BDCraft - 1.21.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "9097c74ed90269c16e133089fa81b6fafee945e0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8855284
+project-id = 1690767

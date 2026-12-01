@@ -1,0 +1,10 @@
+# ProgTech FTB Backups 3 Server Backup Config
+# Automatic world backups every 2 hours, keeping 8 snapshots.
+
+[general]
+	enabled = true
+	backup_cron = "0 0 */2 * * ?"
+	max_backups = 8
+	only_if_players_been_online = true
+	display_file_size = true
+	manual_backups_time = 0

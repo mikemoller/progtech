@@ -1,0 +1,71 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "endgame"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "item": "cataclysm:cursium_ingot"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF3CE0B5",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.progtech.cursium"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 21.0,
+      "armor/boots": 3.5,
+      "armor/chestplate": 7.5,
+      "armor/helmet": 3.5,
+      "armor/leggings": 6.5,
+      "armor_durability": 64.0,
+      "armor_toughness": 9.0,
+      "attack_damage": 7.5,
+      "attack_speed": 0.3,
+      "charging_value": 1.8,
+      "draw_speed": 0.25,
+      "durability": 2100.0,
+      "enchantment_value": 36.0,
+      "harvest_speed": 26.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_azure_electrum_tools",
+        "level_hint": "4",
+        "name": "cursium"
+      },
+      "magic_armor": 22.0,
+      "magic_damage": 12.0,
+      "projectile_accuracy": 1.6,
+      "projectile_speed": 1.9,
+      "ranged_damage": 4.0,
+      "rarity": 120.0,
+      "repair_value": 0.5,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:swift_swim"
+        },
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 4,
+          "trait": "silentgear:accelerate"
+        }
+      ]
+    }
+  }
+}

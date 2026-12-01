@@ -1,0 +1,273 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "04_tier3_industrial"
+	group: "1000000000000002"
+	icon: {
+		id: "mekanism:purification_chamber"
+	}
+	id: "100000000000006B"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"1000000000000052"
+			]
+			id: "100000000000006C"
+			rewards: [
+				{
+					count: 4
+					id: "1000000000000073"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_speed"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000074"
+					type: "xp"
+					xp: 140
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000075"
+					item: {
+						count: 1
+						id: "mekanism:purification_chamber"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			dependencies: [
+				"100000000000006C"
+			]
+			id: "100000000000006D"
+			rewards: [
+				{
+					count: 4
+					id: "1000000000000076"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_energy"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000077"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000078"
+					item: {
+						count: 1
+						id: "mekanism:jetpack"
+					}
+					type: "item"
+				}
+			]
+			x: 2.2d
+			y: -1.8d
+		}
+		{
+			dependencies: [
+				"1000000000000052"
+			]
+			id: "100000000000006E"
+			rewards: [
+				{
+					count: 4
+					id: "1000000000000079"
+					item: {
+						count: 1
+						id: "excessive_utilities:ender_marker"
+					}
+					type: "item"
+				}
+				{
+					id: "100000000000007A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000007B"
+					item: {
+						count: 1
+						id: "excessive_utilities:ender_quarry"
+					}
+					type: "item"
+				}
+				{
+					id: "100000000000007C"
+					item: {
+						count: 1
+						id: "excessive_utilities:item_transfer_node"
+					}
+					type: "item"
+				}
+			]
+			x: 2.2d
+			y: -0.2d
+		}
+		{
+			dependencies: [
+				"1000000000000052"
+			]
+			id: "100000000000006F"
+			rewards: [
+				{
+					count: 2
+					id: "100000000000007D"
+					item: {
+						count: 1
+						id: "computercraft:wireless_modem_normal"
+					}
+					type: "item"
+				}
+				{
+					id: "100000000000007E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000007F"
+					item: {
+						count: 1
+						id: "computercraft:turtle_normal"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"1000000000000052"
+			]
+			id: "1000000000000070"
+			rewards: [
+				{
+					count: 4
+					id: "1000000000000080"
+					item: {
+						count: 1
+						id: "neovitae:tabula_spiritus"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000081"
+					type: "xp"
+					xp: 160
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000082"
+					item: {
+						count: 1
+						id: "neovitae:blood_orb_master"
+					}
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"1000000000000070"
+				"100000000000006D"
+			]
+			id: "1000000000000071"
+			rewards: [
+				{
+					count: 1
+					id: "1000000000000083"
+					item: {
+						count: 1
+						id: "silentgear:starlight_charger"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000084"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000085"
+					item: {
+						count: 1
+						id: "progtech:raid_1_blueprint"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000086"
+					item: {
+						count: 1
+						id: "progtech:stabilized_elite_catalyst"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.8d
+		}
+		{
+			dependencies: [
+				"1000000000000071"
+			]
+			id: "1000000000000072"
+			shape: "octagon"
+			size: 1.4d
+			rewards: [
+				{
+					command: "/ftbchunks admin extra_force_load_chunks @p add 8"
+					icon: {
+						id: "minecraft:lodestone"
+					}
+					id: "1000000000000087"
+					permission_level: 2
+					silent: false
+					team_reward: true
+					type: "command"
+				}
+				{
+					id: "1000000000000088"
+					type: "xp"
+					xp: 350
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000089"
+					item: {
+						count: 1
+						id: "mekanism:elite_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			x: 7.6d
+			y: 0.0d
+		}
+	]
+}

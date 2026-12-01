@@ -1,0 +1,13 @@
+name = "Just Enough Items BDCraft"
+filename = "[512x - 32x] JEI BDCraft - 1.20-1.21.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "ddac5b422d64186eb3f3840b712657d05e6b5c82"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8791848
+project-id = 1397486

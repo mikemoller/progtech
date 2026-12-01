@@ -1,0 +1,13 @@
+name = "Patchouli BDCraft"
+filename = "[32x] Patchouli BDCraft - 1.20-1.21.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "504b967016f04545ba88e10d335a398da17d7136"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7466526
+project-id = 1431287

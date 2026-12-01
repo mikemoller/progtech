@@ -1,0 +1,260 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "07_coop_raids_capstone"
+	group: "1000000000000003"
+	icon: {
+		id: "cataclysm:ignitium_ingot"
+	}
+	id: "10000000000000BC"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "10000000000000BD"
+			rewards: [
+				{
+					count: 4
+					id: "10000000000000C6"
+					item: {
+						count: 1
+						id: "cataclysm:ancient_metal_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "10000000000000C7"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "10000000000000C8"
+					item: {
+						count: 1
+						id: "cataclysm:remnant_skull"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.2d
+		}
+		{
+			id: "10000000000000BE"
+			rewards: [
+				{
+					count: 2
+					id: "10000000000000C9"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "10000000000000CA"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "10000000000000CB"
+					item: {
+						count: 1
+						id: "cataclysm:monstrous_horn"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"10000000000000BD"
+			]
+			id: "10000000000000BF"
+			rewards: [
+				{
+					id: "10000000000000CC"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "10000000000000CD"
+					item: {
+						count: 1
+						id: "cataclysm:witherite_block"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.2d
+		}
+		{
+			dependencies: [
+				"10000000000000BE"
+			]
+			id: "10000000000000C0"
+			rewards: [
+				{
+					id: "10000000000000CE"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "10000000000000CF"
+					item: {
+						count: 1
+						id: "cataclysm:gauntlet_of_guard"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"10000000000000BF"
+			]
+			id: "10000000000000C1"
+			rewards: [
+				{
+					id: "10000000000000D0"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "10000000000000D1"
+					item: {
+						count: 1
+						id: "cataclysm:ignitium_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.8d
+		}
+		{
+			dependencies: [
+				"10000000000000BF"
+				"10000000000000C0"
+			]
+			id: "10000000000000C2"
+			rewards: [
+				{
+					id: "10000000000000D2"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "10000000000000D3"
+					item: {
+						count: 1
+						id: "cataclysm:abyssal_egg"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"10000000000000C0"
+			]
+			id: "10000000000000C3"
+			rewards: [
+				{
+					id: "10000000000000D4"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "10000000000000D5"
+					item: {
+						count: 1
+						id: "cataclysm:cursium_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.8d
+		}
+		{
+			dependencies: [
+				"10000000000000AA"
+			]
+			id: "10000000000000C4"
+			shape: "diamond"
+			size: 1.2d
+			rewards: [
+				{
+					id: "10000000000000D6"
+					type: "xp"
+					xp: 750
+				}
+			]
+			tasks: [
+				{
+					id: "10000000000000D7"
+					item: {
+						count: 1
+						id: "progtech:singularity_chassis"
+					}
+					type: "item"
+				}
+			]
+			x: 8.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"10000000000000C4"
+				"10000000000000C1"
+				"10000000000000C2"
+				"10000000000000C3"
+				"10000000000000AB"
+			]
+			id: "10000000000000C5"
+			shape: "hexagon"
+			size: 1.8d
+			rewards: [
+				{
+					id: "10000000000000D8"
+					type: "xp"
+					xp: 5000
+				}
+			]
+			tasks: [
+				{
+					id: "10000000000000D9"
+					item: {
+						count: 1
+						id: "progtech:progtech_singularity"
+					}
+					type: "item"
+				}
+			]
+			x: 11.2d
+			y: 0.0d
+		}
+	]
+}

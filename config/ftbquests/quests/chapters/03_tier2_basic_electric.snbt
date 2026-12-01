@@ -1,0 +1,282 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "03_tier2_basic_electric"
+	group: "1000000000000002"
+	icon: {
+		id: "mekanism:enrichment_chamber"
+	}
+	id: "100000000000004B"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"1000000000000031"
+			]
+			id: "100000000000004C"
+			rewards: [
+				{
+					count: 16
+					id: "1000000000000053"
+					item: {
+						count: 1
+						id: "mekanism:basic_logistical_transporter"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000054"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000055"
+					item: {
+						count: 1
+						id: "mekanism:enrichment_chamber"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000056"
+					item: {
+						count: 1
+						id: "mekanismgenerators:wind_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.2d
+		}
+		{
+			dependencies: [
+				"100000000000004C"
+			]
+			id: "100000000000004D"
+			rewards: [
+				{
+					count: 4
+					id: "1000000000000057"
+					item: {
+						count: 1
+						id: "quarryplus:marker"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000058"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000059"
+					item: {
+						count: 1
+						id: "quarryplus:quarry"
+					}
+					type: "item"
+				}
+			]
+			x: 2.2d
+			y: -1.8d
+		}
+		{
+			dependencies: [
+				"100000000000004C"
+			]
+			id: "100000000000004E"
+			rewards: [
+				{
+					count: 4
+					id: "100000000000005A"
+					item: {
+						count: 1
+						id: "computercraft:monitor_normal"
+					}
+					type: "item"
+				}
+				{
+					id: "100000000000005B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000005C"
+					item: {
+						count: 1
+						id: "computercraft:computer_normal"
+					}
+					type: "item"
+				}
+			]
+			x: 2.2d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"100000000000004C"
+			]
+			id: "100000000000004F"
+			rewards: [
+				{
+					count: 1
+					id: "100000000000005D"
+					item: {
+						count: 1
+						id: "actuallyadditions:farmer"
+					}
+					type: "item"
+				}
+				{
+					id: "100000000000005E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000005F"
+					item: {
+						count: 1
+						id: "actuallyadditions:empowerer"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1000000000000060"
+					item: {
+						count: 1
+						id: "actuallyadditions:display_stand"
+					}
+					type: "item"
+				}
+			]
+			x: 4.4d
+			y: -1.2d
+		}
+		{
+			dependencies: [
+				"1000000000000031"
+			]
+			id: "1000000000000050"
+			rewards: [
+				{
+					count: 4
+					id: "1000000000000061"
+					item: {
+						count: 1
+						id: "neovitae:tabula_animata"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000062"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000063"
+					item: {
+						count: 1
+						id: "neovitae:blood_orb_magician"
+					}
+					type: "item"
+				}
+			]
+			x: 2.2d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"1000000000000050"
+				"100000000000004F"
+			]
+			id: "1000000000000051"
+			rewards: [
+				{
+					count: 2
+					id: "1000000000000064"
+					item: {
+						count: 1
+						id: "create:deployer"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000065"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000066"
+					item: {
+						count: 1
+						id: "progtech:nether_structure_blueprint"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000067"
+					item: {
+						count: 1
+						id: "progtech:stabilized_advanced_catalyst"
+					}
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"1000000000000051"
+			]
+			id: "1000000000000052"
+			shape: "octagon"
+			size: 1.4d
+			rewards: [
+				{
+					command: "/ftbchunks admin extra_force_load_chunks @p add 6"
+					icon: {
+						id: "minecraft:lodestone"
+					}
+					id: "1000000000000068"
+					permission_level: 2
+					silent: false
+					team_reward: true
+					type: "command"
+				}
+				{
+					id: "1000000000000069"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000006A"
+					item: {
+						count: 1
+						id: "mekanism:advanced_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			x: 7.4d
+			y: 0.0d
+		}
+	]
+}

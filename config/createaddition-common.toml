@@ -1,0 +1,17 @@
+# ProgTech Create Crafts & Additions Balance Config
+# Keeps Create Alternator as an early/auxiliary bridge into Actually Additions & early FE,
+# while Mekanism Generators remains the clear mid/late-game power backbone.
+
+[general]
+	# Tuned down slightly from default so spamming early waterwheels does not beat Mekanism Generators
+	fe_rpm = 48
+
+[alternator]
+	alternator_efficiency = 0.65
+	alternator_max_output = 240
+	alternator_capacity = 10000
+
+[electric_motor]
+	electric_motor_max_input = 1000
+	electric_motor_capacity = 10000
+	electric_motor_minimum_consumption = 8

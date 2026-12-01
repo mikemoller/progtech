@@ -1,0 +1,13 @@
+name = "Mekanism Generators BDCraft"
+filename = "[64x] Mekanism Generators BDCraft - 1.20-1.21.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "65403afb2f4525fae6c5597b8e799d89a45193c5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7380113
+project-id = 1413632

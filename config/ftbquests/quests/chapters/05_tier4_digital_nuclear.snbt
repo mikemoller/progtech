@@ -1,0 +1,258 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "05_tier4_digital_nuclear"
+	group: "1000000000000002"
+	icon: {
+		id: "refinedstorage:controller"
+	}
+	id: "100000000000008A"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"1000000000000072"
+			]
+			id: "100000000000008B"
+			size: 1.2d
+			rewards: [
+				{
+					count: 1
+					id: "1000000000000091"
+					item: {
+						count: 1
+						id: "refinedstorage:64k_storage_disk"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000092"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000093"
+					item: {
+						count: 1
+						id: "refinedstorage:controller"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000094"
+					item: {
+						count: 1
+						id: "refinedstorage:crafting_grid"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000095"
+					item: {
+						count: 1
+						id: "refinedstorage:wireless_transmitter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			dependencies: [
+				"1000000000000072"
+			]
+			id: "100000000000008C"
+			rewards: [
+				{
+					count: 4
+					id: "1000000000000096"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_chemical"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000097"
+					type: "xp"
+					xp: 180
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000098"
+					item: {
+						count: 1
+						id: "mekanism:chemical_injection_chamber"
+					}
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: -1.6d
+		}
+		{
+			dependencies: [
+				"100000000000008C"
+			]
+			id: "100000000000008D"
+			rewards: [
+				{
+					count: 1
+					id: "1000000000000099"
+					item: {
+						count: 1
+						id: "mekanism:hazmat_mask"
+					}
+					type: "item"
+				}
+				{
+					id: "100000000000009A"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "100000000000009B"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "100000000000009C"
+					item: {
+						count: 1
+						id: "mekanism:pellet_polonium"
+					}
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1000000000000072"
+			]
+			id: "100000000000008E"
+			rewards: [
+				{
+					count: 4
+					id: "100000000000009D"
+					item: {
+						count: 1
+						id: "neovitae:tabula_aetherea"
+					}
+					type: "item"
+				}
+				{
+					id: "100000000000009E"
+					type: "xp"
+					xp: 220
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000009F"
+					item: {
+						count: 1
+						id: "neovitae:blood_orb_archmage"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.4d
+		}
+		{
+			dependencies: [
+				"100000000000008E"
+				"100000000000008D"
+			]
+			id: "100000000000008F"
+			rewards: [
+				{
+					count: 1
+					id: "10000000000000A0"
+					item: {
+						count: 1
+						id: "mekanism:jetpack_armored"
+					}
+					type: "item"
+				}
+				{
+					id: "10000000000000A1"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "10000000000000A2"
+					item: {
+						count: 1
+						id: "progtech:raid_2_blueprint"
+					}
+					type: "item"
+				}
+				{
+					id: "10000000000000A3"
+					item: {
+						count: 1
+						id: "progtech:stabilized_ultimate_catalyst"
+					}
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 0.8d
+		}
+		{
+			dependencies: [
+				"100000000000008F"
+				"100000000000008B"
+			]
+			id: "1000000000000090"
+			shape: "octagon"
+			size: 1.4d
+			rewards: [
+				{
+					command: "/ftbchunks admin extra_force_load_chunks @p add 16"
+					icon: {
+						id: "minecraft:lodestone"
+					}
+					id: "10000000000000A4"
+					permission_level: 2
+					silent: false
+					team_reward: true
+					type: "command"
+				}
+				{
+					id: "10000000000000A5"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "10000000000000A6"
+					item: {
+						count: 1
+						id: "mekanism:ultimate_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			x: 7.4d
+			y: 0.0d
+		}
+	]
+}

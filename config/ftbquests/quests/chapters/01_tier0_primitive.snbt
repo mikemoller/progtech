@@ -1,0 +1,222 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "01_tier0_primitive"
+	group: "1000000000000002"
+	icon: {
+		id: "create:andesite_alloy"
+	}
+	id: "1000000000000011"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1000000000000012"
+			rewards: [
+				{
+					count: 8
+					id: "1000000000000018"
+					item: {
+						count: 1
+						id: "silentgear:blueprint_paper"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000019"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "100000000000001A"
+					item: {
+						count: 1
+						id: "silentgear:blueprint_package"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1000000000000012"
+			]
+			id: "1000000000000013"
+			rewards: [
+				{
+					count: 8
+					id: "100000000000001B"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
+				}
+				{
+					id: "100000000000001C"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "100000000000001D"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"1000000000000013"
+			]
+			id: "1000000000000014"
+			rewards: [
+				{
+					count: 6
+					id: "100000000000001E"
+					item: {
+						count: 1
+						id: "create:belt_connector"
+					}
+					type: "item"
+				}
+				{
+					id: "100000000000001F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000020"
+					item: {
+						count: 1
+						id: "create:water_wheel"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000021"
+					item: {
+						count: 1
+						id: "create:millstone"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"1000000000000012"
+			]
+			id: "1000000000000015"
+			rewards: [
+				{
+					count: 4
+					id: "1000000000000022"
+					item: {
+						count: 1
+						id: "neovitae:tabula_rasa"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000023"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000024"
+					item: {
+						count: 1
+						id: "neovitae:ara_vitae"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"1000000000000015"
+			]
+			id: "1000000000000016"
+			rewards: [
+				{
+					id: "1000000000000025"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "1000000000000026"
+					item: {
+						count: 1
+						id: "neovitae:blood_orb_weak"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"1000000000000014"
+				"1000000000000016"
+			]
+			icon: {
+				id: "create:andesite_casing"
+			}
+			id: "1000000000000017"
+			shape: "octagon"
+			size: 1.4d
+			rewards: [
+				{
+					count: 1
+					id: "1000000000000027"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+				{
+					id: "1000000000000028"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1000000000000029"
+					item: {
+						count: 1
+						id: "create:andesite_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 0.0d
+		}
+	]
+}

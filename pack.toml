@@ -1,0 +1,13 @@
+name = "ProgTech"
+author = "Mike"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "67ff49317e71488ccf4fb992c68a55a1b28462f50ea3ddf3604d3d9c35565a4d"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

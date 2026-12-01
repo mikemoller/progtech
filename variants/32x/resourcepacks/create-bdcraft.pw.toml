@@ -1,0 +1,13 @@
+name = "Create BDCraft"
+filename = "[32x] Create 6 BDCraft - 1.21.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "ae88f5ed8598db11897e40111a0437d666bc4d38"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7485416
+project-id = 1152174
