@@ -25,3 +25,6 @@ client-export/**
 *.mrpack
 *.zip
 *.log
+
+# Resource pack generator sources (built output lives in resourcepacks/)
+resourcepack-src/**

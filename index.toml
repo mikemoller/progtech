@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = ".tools/packwiz-installer-bootstrap.jar"
+hash = "a8fbb24dc604278e97f4688e82d3d91a318b98efc08d5dbfcbcbcab6443d116c"
+
+[[files]]
 file = "config/almostunified/placeholders.json"
 hash = "acd64d1114f4a533b1a544bf79d1c23c6bdb9c7c023300409ac96cecdc2e1063"
 
@@ -426,26 +430,6 @@ metafile = true
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
 hash = "4be832dfd0c961fc981fb6e47eeb95197bb33ac1a30a53516b787b32152f961f"
-metafile = true
-
-[[files]]
-file = "resourcepacks/appleskin-bdcraft.pw.toml"
-hash = "c63a00f45cd2d33b2d74ca5f85789c494d3d12e67f91a6738beb05d18a4e8eeb"
-metafile = true
-
-[[files]]
-file = "resourcepacks/curios-bdcraft.pw.toml"
-hash = "271b3f03e234e71dbb964fd66be61182cb0028c56a3609089cfae2d69409c0ff"
-metafile = true
-
-[[files]]
-file = "resourcepacks/just-enough-items-bdcraft.pw.toml"
-hash = "0ed5517dfd581fe96dbc30c779cbc387ce3589468123e0e019dce264da1dab6c"
-metafile = true
-
-[[files]]
-file = "resourcepacks/xaeros-minimap-bdcraft.pw.toml"
-hash = "ec5ab15f8a7560eac03dc6d094b2cda5b4041396cb964b945c7663a489b39ca7"
 metafile = true
 
 [[files]]

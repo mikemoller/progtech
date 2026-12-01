@@ -22,7 +22,7 @@ try {
   git commit -m $commitMsg
   git tag -a "v$Version" -m $commitMsg
   git push origin main --follow-tags
-  Write-Host "Pushed v$Version! GitHub Actions will publish updated 32x & 64x endpoints and release artifacts."
+  Write-Host "Pushed v$Version! GitHub Actions will publish https://mikemoller.github.io/progtech/pack.toml and the v$Version release."
 } finally {
   Pop-Location
 }

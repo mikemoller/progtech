@@ -1,4 +1,4 @@
-name: Publish Packwiz Variants (32x & 64x)
+name: Publish ProgTech Packwiz
 
 on:
   push:
@@ -31,32 +31,30 @@ jobs:
       - name: Install packwiz
         run: go install github.com/packwiz/packwiz@latest
 
-      - name: Build 32x and 64x packwiz trees
+      - name: Build packwiz site
         run: |
           set -euo pipefail
-          mkdir -p dist/32x dist/64x mrpacks
+          mkdir -p dist mrpacks
 
           VERSION=$(grep '^version =' pack.toml | head -n1 | sed -E 's/version = "(.*)"/\1/')
           COMMIT_SHORT=$(git rev-parse --short HEAD)
 
-          for VARIANT in 32x 64x; do
-            OUT="dist/${VARIANT}"
-            cp pack.toml index.toml .packwizignore "${OUT}/"
-            for DIR in config defaultconfigs kubejs mods resourcepacks shaderpacks; do
-              if [ -d "${DIR}" ]; then
-                cp -r "${DIR}" "${OUT}/${DIR}"
-              fi
-            done
-            cp variants/${VARIANT}/resourcepacks/*.pw.toml "${OUT}/resourcepacks/"
-            (cd "${OUT}" && packwiz refresh)
+          cp pack.toml index.toml .packwizignore dist/
+          for DIR in config defaultconfigs kubejs mods shaderpacks; do
+            if [ -d "${DIR}" ]; then
+              cp -r "${DIR}" "dist/${DIR}"
+            fi
           done
+
+          (cd dist && packwiz refresh)
+          rm -f dist/.packwizignore
 
           cat > dist/index.html <<EOF
           <!doctype html>
           <html lang="en">
           <head>
             <meta charset="utf-8" />
-            <title>ProgTech Packwiz Update Endpoints</title>
+            <title>ProgTech Packwiz Update Endpoint</title>
             <style>
               body { font-family: system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 16px; line-height: 1.5; }
               code { background: #f2f2f2; padding: 2px 6px; border-radius: 4px; }
@@ -65,25 +63,17 @@ jobs:
           </head>
           <body>
             <h1>ProgTech v${VERSION} (${COMMIT_SHORT})</h1>
-            <ul>
-              <li><strong>32x Performance:</strong> <a href="./32x/pack.toml">32x/pack.toml</a></li>
-              <li><strong>64x High:</strong> <a href="./64x/pack.toml">64x/pack.toml</a></li>
-            </ul>
+            <p><strong>Packwiz URL:</strong> <a href="./pack.toml">https://mikemoller.github.io/progtech/pack.toml</a></p>
             <h2>Prism Launcher Pre-launch Command</h2>
-            <pre>"\$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://mikemoller.github.io/progtech/32x/pack.toml</pre>
-            <pre>"\$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://mikemoller.github.io/progtech/64x/pack.toml</pre>
+            <pre>"\$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://mikemoller.github.io/progtech/pack.toml</pre>
             <h2>Dedicated Server Sync</h2>
-            <pre>java -jar packwiz-installer-bootstrap.jar -g -s server https://mikemoller.github.io/progtech/32x/pack.toml</pre>
+            <pre>java -jar packwiz-installer-bootstrap.jar -g -s server https://mikemoller.github.io/progtech/pack.toml</pre>
           </body>
           </html>
           EOF
 
-          # Remove .packwizignore from published static output (not needed by installer)
-          rm -f dist/32x/.packwizignore dist/64x/.packwizignore
-
           if [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
-            (cd dist/32x && packwiz -y modrinth export -o "../../mrpacks/ProgTech-${VERSION}-32x.mrpack")
-            (cd dist/64x && packwiz -y modrinth export -o "../../mrpacks/ProgTech-${VERSION}-64x.mrpack")
+            (cd dist && packwiz -y modrinth export -o "../mrpacks/ProgTech-${VERSION}.mrpack")
           fi
 
       - name: Upload Pages artifact

@@ -9,7 +9,7 @@ See [DESIGN.md](DESIGN.md) for the complete game-design blueprint, tier table, a
 ## What's Inside
 
 - **Loader:** Minecraft `1.21.1` · NeoForge `21.1.268` · **Java 21 required**
-- **60 pinned mods**, **2 client shaderpacks** (*Complementary Reimagined r5.10* & *MakeUp - Ultra Fast 9.6b*), and **11 client BDCraft 1.21 mod patches** — all cleanly tagged `both` vs `client` so server builds never pull client-only files.
+- **60 pinned mods** and **2 client shaderpacks** (*Complementary Reimagined r5.10* & *MakeUp - Ultra Fast 9.6b*) — cleanly tagged `both` vs `client` so server builds never pull client-only files. *(BDCraft 32x & 64x resource pack bundles are shared privately via Google Drive so the modpack repo stays resolution-independent.)*
 - **Custom KubeJS Progression (`kubejs/`):**
   - 6-tier progression (**Tier 0 Primitive → Tier 5 Endgame & Capstone**) with two-way **Neo Vitae ↔ Tech** weaving.
   - **Option A Reusable Blueprint Seeds:** Dungeon & Cataclysm boss drops are forged once into reusable Blueprints (never consumed!) and scaled via crafting (1×) or **Create Sequenced Assembly** (2×).
@@ -26,32 +26,23 @@ See [DESIGN.md](DESIGN.md) for the complete game-design blueprint, tier table, a
 
 ## Quick Start: Client (Prism Launcher)
 
-### Option 1: Auto-Updating Starter Zip (Recommended!)
-Build the lightweight one-time Prism starter zips locally (includes `packwiz-installer-bootstrap.jar`, the pre-launch auto-updater URL, tuned `options.txt` & `iris.properties`, and optionally your local `PureBDcraft` base zip):
-```powershell
-.\scripts\build-starter-zips.ps1
-```
-Send each player their matching starter zip once (`client-export/ProgTech-<ver>-32x-Performance-Starter.zip` or `64x-High-Starter.zip`) and drag-and-drop it into **Prism Launcher**.
-- **32x auto-update URL:** `https://mikemoller.github.io/progtech/32x/pack.toml`
-- **64x auto-update URL:** `https://mikemoller.github.io/progtech/64x/pack.toml`
-
-Every time you edit a KubeJS recipe, quest, config, or mod and push to `main` (or run `.\scripts\release.ps1 0.1.1 "Short summary"`), GitHub Actions rebuilds both `32x` and `64x` endpoints automatically. Your friends receive only the changed files on next launch — their `PureBDcraft` base zip, keybinds, shader settings, and saves are never overwritten.
-
-### Option 2: Manual Pre-Launch Setup on an Existing Instance
 1. In Prism Launcher, create a **Minecraft 1.21.1 + NeoForge 21.1.268** instance with **Java 21** and **6–8 GB RAM**.
-2. Drop `packwiz-installer-bootstrap.jar` into the instance's `.minecraft/` folder.
+2. Drop `packwiz-installer-bootstrap.jar` ([latest release](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest)) into the instance's `.minecraft/` folder.
 3. Under **Instance Settings → Custom Commands → Pre-launch command**, set:
-   - **32x:** `"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://mikemoller.github.io/progtech/32x/pack.toml`
-   - **64x:** `"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://mikemoller.github.io/progtech/64x/pack.toml`
+   ```text
+   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://mikemoller.github.io/progtech/pack.toml
+   ```
+4. *(One-time textures & presets)* Grab either `ProgTech-BDCraft-32x.zip` or `ProgTech-BDCraft-64x.zip` from our shared Google Drive and extract it directly into `.minecraft/` (includes PureBDcraft, all 11 BDCraft mod patches, tuned `options.txt`, and `config/iris.properties`).
+5. Click **Launch**! Every time `main` is updated on GitHub, Prism automatically pulls only changed mods, configs, quests, and KubeJS scripts — leaving your Google Drive resource packs, keybinds, and saves untouched.
 
 ---
 
 ## Quick Start: Dedicated Server
 
 1. Install **Java 21** and **NeoForge `21.1.268`** server in your server folder.
-2. Sync **server-side files only** (automatically skips Sodium, Iris, Colorwheel, Xaero's, AppleSkin, Mouse Tweaks, Athena, ImmediatelyFast, Entity Culling, Better Advanced Tooltips, shaders, and resource packs):
+2. Sync **server-side files only** (automatically skips Sodium, Iris, Colorwheel, Xaero's, AppleSkin, Mouse Tweaks, Athena, ImmediatelyFast, Entity Culling, Better Advanced Tooltips, and shaders):
    ```powershell
-   java -jar packwiz-installer-bootstrap.jar -g -s server https://mikemoller.github.io/progtech/32x/pack.toml
+   java -jar packwiz-installer-bootstrap.jar -g -s server https://mikemoller.github.io/progtech/pack.toml
    ```
    *(Or run `packwiz serve` locally inside `G:\Games\ProgTech` and point the bootstrapper at `http://localhost:8080/pack.toml`.)*
 3. Recommended `server.properties` & JVM flags:
@@ -71,7 +62,7 @@ Because BDcraft does not allow third-party redistribution on Modrinth/CurseForge
 1. Download **PureBDcraft 1.21 r8** from [bdcraft.net](https://bdcraft.net/downloads/purebdcraft-minecraft/#dl-121) (*choose MC 1.21, not 26.x*).
 2. Place it in `resourcepacks/` (or drop it directly into `G:\Games\ProgTech\resourcepacks\` and run `packwiz refresh` if sharing privately).
 3. Order your Resource Packs in-game (top → bottom):
-   1. All **11 bundled BDCraft mod patches** (Create 6, Mekanism, Mekanism Generators, Refined Storage, Actually Additions, CC: Tweaked, Patchouli, Curios, AppleSkin, Xaero's Minimap, JEI)
+   1. All **11 bundled BDCraft mod patches** (Create 6, Mekanism, Mekanism Generators, Refined Storage, Actually Additions, CC: Tweaked, Patchouli, Curios, AppleSkin, Xaero's Minimap, JEI) plus the in-repo `[32x] Pretty Pipes BDCraft` patch (generated by `resourcepack-src/prettypipes-bdcraft/build.py`)
    2. `PureBDcraft 1.21 r8` (base at bottom)
 
 | Setting | GTX 1060 6 GB + Ryzen 5 1500X | Stronger PCs |
