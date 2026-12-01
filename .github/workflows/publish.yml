@@ -70,7 +70,7 @@ jobs:
           MaxMemAlloc=6144
           LowMemWarning=true
           OverrideCommands=true
-          PreLaunchCommand="\$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://mikemoller.github.io/progtech/pack.toml
+          PreLaunchCommand="\"\$INST_JAVA\" -jar packwiz-installer-bootstrap.jar https://mikemoller.github.io/progtech/pack.toml"
           AutoCloseConsole=false
           CloseAfterLaunch=false
           CountGameTime=true
