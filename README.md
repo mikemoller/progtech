@@ -26,14 +26,13 @@ See [DESIGN.md](DESIGN.md) for the complete game-design blueprint, tier table, a
 
 ## Quick Start: Client (Prism Launcher)
 
-1. In Prism Launcher, create a **Minecraft 1.21.1 + NeoForge 21.1.268** instance with **Java 21** and **6–8 GB RAM**.
-2. Drop `packwiz-installer-bootstrap.jar` ([latest release](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest)) into the instance's `.minecraft/` folder.
-3. Under **Instance Settings → Custom Commands → Pre-launch command**, set:
+1. In Prism Launcher, click **Add Instance → Import** and paste:
    ```text
-   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://mikemoller.github.io/progtech/pack.toml
+   https://mikemoller.github.io/progtech/ProgTech.zip
    ```
-4. *(One-time textures & presets)* Grab either `ProgTech-BDCraft-32x.zip` or `ProgTech-BDCraft-64x.zip` from our shared Google Drive and extract it directly into `.minecraft/` (includes PureBDcraft, all 11 BDCraft mod patches, tuned `options.txt`, and `config/iris.properties`).
-5. Click **Launch**! Every time `main` is updated on GitHub, Prism automatically pulls only changed mods, configs, quests, and KubeJS scripts — leaving your Google Drive resource packs, keybinds, and saves untouched.
+   *(This tiny CI-generated zip automatically configures Minecraft `1.21.1` + NeoForge `21.1.268`, 6 GB RAM, `packwiz-installer-bootstrap.jar`, and the auto-updater Pre-launch command pointing to `https://mikemoller.github.io/progtech/pack.toml`.)*
+2. *(One-time textures & presets)* Grab either `ProgTech-BDCraft-32x.zip` or `ProgTech-BDCraft-64x.zip` from our shared Google Drive and extract it directly into the instance's `.minecraft/` folder (includes PureBDcraft, all 11 BDCraft mod patches, tuned `options.txt`, and `config/iris.properties`).
+3. Click **Launch**! Every time `main` is updated on GitHub, Prism automatically pulls only changed mods, configs, quests, and KubeJS scripts — leaving your Google Drive resource packs, keybinds, and saves untouched.
 
 ---
 

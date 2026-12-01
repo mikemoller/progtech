@@ -37,6 +37,8 @@ jobs:
           mkdir -p dist mrpacks
 
           VERSION=$(grep '^version =' pack.toml | head -n1 | sed -E 's/version = "(.*)"/\1/')
+          MC_VER=$(grep '^minecraft =' pack.toml | head -n1 | sed -E 's/minecraft = "(.*)"/\1/')
+          NF_VER=$(grep '^neoforge =' pack.toml | head -n1 | sed -E 's/neoforge = "(.*)"/\1/')
           COMMIT_SHORT=$(git rev-parse --short HEAD)
 
           cp pack.toml index.toml .packwizignore dist/
@@ -48,6 +50,65 @@ jobs:
 
           (cd dist && packwiz refresh)
           rm -f dist/.packwizignore
+
+          # Build a tiny one-click Prism Launcher import zip (no textures/mods bundled)
+          mkdir -p prism-stage/minecraft
+          curl -fsSL -o prism-stage/minecraft/packwiz-installer-bootstrap.jar \
+            https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar
+
+          cat > prism-stage/instance.cfg <<EOF
+          [General]
+          ConfigVersion=1.3
+          InstanceType=OneSix
+          name=ProgTech
+          AutomaticJava=true
+          IgnoreJavaCompatibility=false
+          OverrideJavaLocation=false
+          OverrideJavaArgs=false
+          OverrideMemory=true
+          MinMemAlloc=512
+          MaxMemAlloc=6144
+          LowMemWarning=true
+          OverrideCommands=true
+          PreLaunchCommand="\$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://mikemoller.github.io/progtech/pack.toml
+          AutoCloseConsole=false
+          CloseAfterLaunch=false
+          CountGameTime=true
+          EOF
+
+          cat > prism-stage/mmc-pack.json <<EOF
+          {
+              "components": [
+                  {
+                      "cachedConflicts": [{ "uid": "org.lwjgl" }],
+                      "cachedName": "LWJGL 3",
+                      "cachedVersion": "3.3.3",
+                      "cachedVolatile": true,
+                      "dependencyOnly": true,
+                      "uid": "org.lwjgl3",
+                      "version": "3.3.3"
+                  },
+                  {
+                      "cachedName": "Minecraft",
+                      "cachedRequires": [{ "suggests": "3.3.3", "uid": "org.lwjgl3" }],
+                      "cachedVersion": "${MC_VER}",
+                      "important": true,
+                      "uid": "net.minecraft",
+                      "version": "${MC_VER}"
+                  },
+                  {
+                      "cachedName": "NeoForge",
+                      "cachedRequires": [{ "equals": "${MC_VER}", "uid": "net.minecraft" }],
+                      "cachedVersion": "${NF_VER}",
+                      "uid": "net.neoforged",
+                      "version": "${NF_VER}"
+                  }
+              ],
+              "formatVersion": 1
+          }
+          EOF
+
+          (cd prism-stage && zip -r ../dist/ProgTech.zip instance.cfg mmc-pack.json minecraft)
 
           cat > dist/index.html <<EOF
           <!doctype html>
@@ -63,9 +124,11 @@ jobs:
           </head>
           <body>
             <h1>ProgTech v${VERSION} (${COMMIT_SHORT})</h1>
-            <p><strong>Packwiz URL:</strong> <a href="./pack.toml">https://mikemoller.github.io/progtech/pack.toml</a></p>
-            <h2>Prism Launcher Pre-launch Command</h2>
-            <pre>"\$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://mikemoller.github.io/progtech/pack.toml</pre>
+            <h2>One-Click Prism Launcher Import URL</h2>
+            <p>In Prism Launcher: <strong>Add Instance &rarr; Import &rarr; paste this URL:</strong></p>
+            <pre>https://mikemoller.github.io/progtech/ProgTech.zip</pre>
+            <h2>Packwiz Auto-Update Endpoint (already pre-configured in ProgTech.zip)</h2>
+            <p><a href="./pack.toml">https://mikemoller.github.io/progtech/pack.toml</a></p>
             <h2>Dedicated Server Sync</h2>
             <pre>java -jar packwiz-installer-bootstrap.jar -g -s server https://mikemoller.github.io/progtech/pack.toml</pre>
           </body>
