@@ -9,7 +9,7 @@ See [DESIGN.md](DESIGN.md) for the complete game-design blueprint, tier table, a
 ## What's Inside
 
 - **Loader:** Minecraft `1.21.1` · NeoForge `21.1.268` · **Java 21 required**
-- **60 pinned mods** and **2 client shaderpacks** (*Complementary Reimagined r5.10* & *MakeUp - Ultra Fast 9.6b*) — cleanly tagged `both` vs `client` so server builds never pull client-only files. *(BDCraft 32x & 64x resource pack bundles are shared privately via Google Drive so the modpack repo stays resolution-independent.)*
+- **62 pinned mods** and **2 client shaderpacks** (*Complementary Reimagined r5.10* & *MakeUp - Ultra Fast 9.6b*) — cleanly tagged `both` vs `client` so server builds never pull client-only files. *(BDCraft 32x & 64x resource pack bundles are shared privately via Google Drive so the modpack repo stays resolution-independent.)*
 - **Custom KubeJS Progression (`kubejs/`):**
   - 6-tier progression (**Tier 0 Primitive → Tier 5 Endgame & Capstone**) with two-way **Neo Vitae ↔ Tech** weaving.
   - **Option A Reusable Blueprint Seeds:** Dungeon & Cataclysm boss drops are forged once into reusable Blueprints (never consumed!) and scaled via crafting (1×) or **Create Sequenced Assembly** (2×).
