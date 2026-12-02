@@ -4,27 +4,27 @@
 	]
 	chapter.1000000000000004.title: "Welcome to ProgTech"
 	chapter.1000000000000011.subtitle: [
-		"First session: Silent Gear, early Create, and your first Ara Vitae"
+		"First session: Silent Gear tools + optional Create or Neo Vitae starters"
 	]
 	chapter.1000000000000011.title: "Tier 0: Primitive"
 	chapter.100000000000002A.subtitle: [
-		"Create Brass, Pretty Pipes glass logistics, Silent Gear grading, and Atomic Reconstructor"
+		"Choose your path! Actually Additions (1.5x), Ender IO (1.8x), Create (optional), or Neo Vitae (optional)"
 	]
-	chapter.100000000000002A.title: "Tier 1: Mechanical"
+	chapter.100000000000002A.title: "Tier 1: Early Automation"
 	chapter.100000000000004B.subtitle: [
-		"Mekanism 1.5x, QuarryPlus, Steel Silent Gear, Computers, and your first Blueprint Seed"
+		"Mekanism 2.0x Ore Doubling, QuarryPlus, Computers, and your first Blueprint Seed"
 	]
 	chapter.100000000000004B.title: "Tier 2: Basic Electric"
 	chapter.100000000000006B.subtitle: [
-		"Mekanism 2.0x Purification, Jetpack, Ender Quarry, Turtles, and Co-op Raid 1"
+		"Mekanism 3.0x Purification, Jetpack, Ender Quarry, Turtles, and Co-op Raid 1"
 	]
 	chapter.100000000000006B.title: "Tier 3: Industrial \\& Magitech"
 	chapter.100000000000008A.subtitle: [
-		"Refined Storage 2, Mekanism 3.0x Injection, Fission Reactor + Lua SCRAM, and Raid 2"
+		"Refined Storage 2, Mekanism 4.0x Injection, Fission Reactor + Lua SCRAM, and Raid 2"
 	]
 	chapter.100000000000008A.title: "Tier 4: Digital \\& Nuclear"
 	chapter.10000000000000A7.subtitle: [
-		"4.5x Dissolution, Fusion, Antimatter SPS, Creative Flight, and Infinite Logistics"
+		"5.0x Dissolution (~11x w/ Fortune III), Fusion, Antimatter SPS, Creative Flight, and Infinite Logistics"
 	]
 	chapter.10000000000000A7.title: "Tier 5: Endgame \\& Antimatter"
 	chapter.10000000000000BC.subtitle: [
@@ -36,34 +36,34 @@
 	chapter_group.1000000000000003.title: "Co-op Raids \\& Capstone"
 	ftbquests.pack_title: "ProgTech"
 	quest.1000000000000005.quest_desc: [
-		"Welcome to &6ProgTech&r! This pack is designed so solo evenings feel just as rewarding as 3-player sessions."
+		"Welcome to &6ProgTech&r! Choose how you want to play across 4 paths: &aClassic Tech&r (Actually Additions, Ender IO, Mekanism), &6Mechanical&r (Create — 100% optional), &cMagitech&r (Neo Vitae — 100% optional until Capstone), and &eExplorer/Raider&r (Silent Gear \\& Cataclysm)."
 		""
-		"&bTeam Setup:&r Join one shared &eFTB Team&r (open your inventory -> FTB Teams button) so base claims and quest unlocks are shared, while item rewards stay &aper-player&r."
+		"&bTeam Setup:&r Join one shared &eFTB Team&r (Inventory -> FTB Teams) so base claims and quest unlocks are shared, while item rewards stay &aper-player&r."
 		""
 		"&bLootr&r gives every player personal dungeon chests, so solo raiding never steals loot from friends."
 	]
-	quest.1000000000000005.quest_subtitle: "Shared FTB Team + Per-Player Rewards"
-	quest.1000000000000005.title: "Solo-Friendly \\& Co-op Ready"
+	quest.1000000000000005.quest_subtitle: "4 Playstyle Paths + Shared Team"
+	quest.1000000000000005.title: "Play Your Way (Solo \\& Co-op)"
 	quest.1000000000000006.quest_desc: [
-		"Dungeon \\& Cataclysm boss drops are used once to forge a &bReusable Blueprint&r."
+		"Nether exploration \\& Cataclysm boss drops are used once to forge a &bReusable Blueprint&r."
 		""
-		"Blueprints are &anever consumed&r! You can craft Stabilized Catalysts at a crafting table (1x output), or drop the Blueprint into a &6Create Sequenced Assembly&r Deployer for &a2x automated output&r."
+		"Blueprints are &anever consumed&r! Craft Stabilized Catalysts via &aActually Additions&r or &bEnder IO&r (1x), or earn a &a2x catalyst bonus&r with &6Create Sequenced Assembly&r or &cNeo Vitae Blood Orbs&r!"
 	]
 	quest.1000000000000006.quest_subtitle: "No repetitive boss grinding!"
 	quest.1000000000000006.title: "Reusable Blueprint Catalysts"
 	quest.1000000000000007.quest_desc: [
-		"Pipez and early wireless are excluded so your factory stays visual: &6Create Belts&r -> &bPretty Pipes&r -> &aMekanism Transporters&r -> &dRefined Storage 2&r (Tier 4)."
+		"Reach early electric automation fast, then scale stepwise into serious ore processing (stacks with Fortune III ~2.2x raw ore!):"
 		""
 		"&eRaw Ore Yield Curve:&r"
-		"- Tier 0 Furnace: 1.0x | Millstone: ~1.2x"
-		"- Tier 1 Create Crush+Wash: ~1.33x + byproducts"
-		"- Tier 2 Mekanism Enrichment: &a1.5x&r"
-		"- Tier 3 Mekanism Purification: &a2.0x&r"
-		"- Tier 4 Mekanism Injection: &b3.0x&r"
-		"- Tier 5 Mekanism Dissolution: &d4.5x&r"
+		"- Tier 0 Furnace: 1.0x | Create Millstone: ~1.2x"
+		"- Tier 1 Create Crush+Wash: ~1.33x | &eAA Crusher: 1.5x&r | &bEnder IO SAG Mill: 1.8x+&r"
+		"- Tier 2 Mekanism Enrichment: &a2.0x&r (classic ore doubling!)"
+		"- Tier 3 Mekanism Purification: &a3.0x&r"
+		"- Tier 4 Mekanism Injection: &b4.0x&r"
+		"- Tier 5 Mekanism Dissolution: &d5.0x&r (~11x per ore block w/ Fortune III!)"
 	]
-	quest.1000000000000007.quest_subtitle: "Watch your factory come alive"
-	quest.1000000000000007.title: "Visible Logistics \\& Ore Curve"
+	quest.1000000000000007.quest_subtitle: "Fast 2x, Deep 5x Endgame"
+	quest.1000000000000007.title: "Stepwise Ore Processing Curve"
 	quest.1000000000000012.quest_desc: [
 		"Silent Gear replaces vanilla tools and Mekanism Tools throughout the entire pack."
 		"Craft a &eBlueprint Package&r to start crafting repairable, upgradable tools part-by-part."
@@ -71,81 +71,86 @@
 	quest.1000000000000012.quest_subtitle: "Craft a Blueprint Package"
 	quest.1000000000000012.title: "Modular Tools: Silent Gear"
 	quest.1000000000000013.quest_desc: [
-		"Combine Andesite with Iron or Zinc nuggets to kick off mechanical power."
+		"&7(Optional Create Path)&r Combine Andesite with Iron or Zinc nuggets if you want to build with rotational power and belts."
 		"Tip: Mixing them in a Create Basin later doubles your efficiency!"
 	]
-	quest.1000000000000013.quest_subtitle: "Foundation of Create"
+	quest.1000000000000013.quest_subtitle: "Optional: Create Starter"
 	quest.1000000000000013.title: "Andesite Alloy"
 	quest.1000000000000014.quest_desc: [
-		"Set up a &6Water Wheel&r and a &6Millstone&r for your first mechanical processing (~1.2x raw ore returns and crushed materials)."
+		"&7(Optional Create Path)&r Set up a &6Water Wheel&r and a &6Millstone&r for early mechanical processing (~1.2x raw ore returns)."
 	]
-	quest.1000000000000014.quest_subtitle: "Waterwheel + Millstone"
+	quest.1000000000000014.quest_subtitle: "Optional: Waterwheel + Millstone"
 	quest.1000000000000014.title: "First Mechanical Processing"
 	quest.1000000000000015.quest_desc: [
-		"Craft an &4Ara Vitae&r (Blood Altar). Neo Vitae grows right alongside your tech — and you can automate it with Create Deployers and Funnels as soon as Tier 1!"
+		"&7(Optional Neo Vitae Path)&r Craft an &4Ara Vitae&r (Blood Altar) if you want to weave Blood Magic into your run. Completely optional until the Endgame Capstone — and gives a &a2x bonus&r on catalyst crafting!"
 	]
-	quest.1000000000000015.quest_subtitle: "Enter Neo Vitae (Magic)"
+	quest.1000000000000015.quest_subtitle: "Optional: Enter Neo Vitae (Magic)"
 	quest.1000000000000015.title: "Awaken the Ara Vitae"
 	quest.1000000000000016.quest_desc: [
-		"Infuse a Diamond in your Ara Vitae to create the &cNovicius Orb of Vitae&r (Tier 1) and bind it to your Anima."
+		"&7(Optional Neo Vitae Path)&r Infuse a Diamond in your Ara Vitae to create the &cNovicius Orb of Vitae&r (Tier 1) and bind it to your Anima."
 		"Tip: Hold an Orb in your off-hand to raise a Sanguine Ward against arrows and projectiles!"
 	]
-	quest.1000000000000016.quest_subtitle: "Orb Tier 1"
+	quest.1000000000000016.quest_subtitle: "Optional: Orb Tier 1"
 	quest.1000000000000016.title: "Novicius Orb of Vitae"
 	quest.1000000000000017.quest_desc: [
-		"You have modular tools, rotational power, and your first Orb of Vitae!"
-		"Craft &6Andesite Casings&r to step into &eTier 1: Mechanical&r (Brass, Pretty Pipes, Create Drills, and the Atomic Reconstructor)."
+		"You've got your first Silent Gear tools and starter metals!"
+		"Step straight into &eTier 1: Early Automation&r and pick your favorite path into Mekanism: &aActually Additions&r, &bEnder IO&r, &6Create&r, or &cNeo Vitae&r!"
 	]
-	quest.1000000000000017.quest_subtitle: "Unlock Tier 1: Mechanical Age"
-	quest.1000000000000017.title: "Tier 0 Complete: Mechanical Dawn"
+	quest.1000000000000017.quest_subtitle: "Unlock Tier 1: Early Automation"
+	quest.1000000000000017.title: "Tier 0 Complete: Ready to Automate"
 	quest.100000000000002B.quest_desc: [
-		"Connect your Sophisticated Storage chests and Create belts with &bPretty Pipes&r."
+		"Connect your chests and machines with &bPretty Pipes&r glass tubes (or pair them with &bEnder IO Conduits&r!)."
 		"Watch items zip visibly through glass pipes, and upgrade them with Extraction, Filter, and Speed modules!"
 	]
-	quest.100000000000002B.quest_subtitle: "Pretty Pipes"
-	quest.100000000000002B.title: "Visible Glass Logistics"
+	quest.100000000000002B.quest_subtitle: "Visible Glass Logistics"
+	quest.100000000000002B.title: "Pretty Pipes"
 	quest.100000000000002C.quest_desc: [
-		"Build &6Crushing Wheels&r and an &6Encased Fan&r washing setup. This brings you to ~1.33x ore yield plus valuable secondary nuggets and XP nuggets."
+		"&7(Optional Create Path)&r Now that you have Brass, build &6Crushing Wheels&r and an &6Encased Fan&r washing setup for ~1.33x ore yield plus secondary nuggets and XP."
 	]
-	quest.100000000000002C.quest_subtitle: "1.33x Raw Ore + Byproducts"
+	quest.100000000000002C.quest_subtitle: "Optional: 1.33x + Byproducts"
 	quest.100000000000002C.title: "Crushing \\& Bulk Washing"
 	quest.100000000000002D.quest_desc: [
-		"Catch a Blaze in a Blaze Burner and mix Copper + Zinc into &eBrass Ingots&r."
-		"Brass unlocks Precision Mechanisms, Brass Funnels, Smart Logistics, and your bridge into Actually Additions \\& Neo Vitae Tier 2!"
+		"&7(Optional Create Path)&r Catch a Blaze in a Blaze Burner and mix Copper + Zinc into &eBrass Ingots&r."
+		"Unlocks Create's alternate recipe into Mekanism, Precision Mechanisms, and &a2x Sequenced Assembly&r catalyst lines!"
 	]
-	quest.100000000000002D.quest_subtitle: "Superheated Mixing"
+	quest.100000000000002D.quest_subtitle: "Optional Create Path -> Mekanism"
 	quest.100000000000002D.title: "The Brass Age"
 	quest.100000000000002E.quest_desc: [
-		"Build a &eMaterial Grader&r to boost your Iron and Brass ingots from Grade E up toward S/SSS before forging tools and armor."
+		"Build a &eMaterial Grader&r to boost your ingots from Grade E up toward S/SSS before forging Silent Gear tools and armor."
 	]
 	quest.100000000000002E.quest_subtitle: "Silent Gear Material Grader"
 	quest.100000000000002E.title: "Grade Your Gear"
 	quest.100000000000002F.quest_desc: [
-		"Craft the &bAtomic Reconstructor&r (gated by Brass \\& Andesite Alloy). Power it with a starter &eCoal Generator&r or a &6Create Alternator&r!"
-		"Shoot its laser beam at Iron, Redstone, Lapis, and Diamonds to create &eEnori, Restonia, Palis, and Diamatine Crystals&r — your key stepping stones into Mekanism."
+		"&aPath 1A — Actually Additions (Fastest Early Electric!):&r"
+		"Craft a &eCoal Generator&r + &bAtomic Reconstructor&r (stock recipe — no Create required!), zap Iron \\& Redstone into Enori \\& Restonia Crystals, and build an &aAA Crusher&r for instant &a1.5x raw ore crushing&r!"
 	]
-	quest.100000000000002F.quest_subtitle: "Actually Additions: Atomic Reconstructor"
-	quest.100000000000002F.title: "Laser Catalysis"
+	quest.100000000000002F.quest_subtitle: "Path 1A: 1.5x AA Crusher + Crystals"
+	quest.100000000000002F.title: "Actually Additions: Fast Electric"
+	quest.10000000000000E0.quest_desc: [
+		"&bPath 1B — Ender IO (Classic Tech):&r"
+		"Light bedrock on fire for &eGrains of Infinity&r, craft a &bStirling Generator&r, &bSAG Mill&r (&a1.8x raw ore&r + byproducts, scales past &a2.0x&r with Grinding Balls!), and &bAlloy Smelter&r for Conductive Alloy \\& Conduits!"
+	]
+	quest.10000000000000E0.quest_subtitle: "Path 1B: 1.8x SAG Mill + Alloy Smelter"
+	quest.10000000000000E0.title: "Ender IO: Classic Tech"
 	quest.1000000000000030.quest_desc: [
-		"Upgrade your Ara Vitae to Tier 2 (8 Runes) and infuse a &eCreate Brass Block&r to forge the &cDiscipulus Orb of Vitae&r."
-		""
-		"&aSolo Tip:&r Place a Create Hopper/Funnel or Deployer feeding Stone into your Ara Vitae and a filtered Brass Funnel pulling out Tabula Rasa so you never hand-click slates!"
+		"&7(Optional Neo Vitae Path)&r Upgrade your Ara Vitae to Tier 2 (8 Runes) and infuse a Redstone Block to forge the &cDiscipulus Orb of Vitae&r."
+		"Unlocks Neo Vitae's alternate Magic recipes straight into Mekanism!"
 	]
-	quest.1000000000000030.quest_subtitle: "Orb Tier 2 (Tech -> Magic!)"
+	quest.1000000000000030.quest_subtitle: "Optional Magic Path -> Mekanism"
 	quest.1000000000000030.title: "Discipulus Orb of Vitae"
 	quest.1000000000000031.quest_desc: [
-		"Unite &6Create Brass&r, &bAtomic Reconstructor Crystals&r, and your &cDiscipulus Orb&r (kept on craft!) to forge your first &aMetallurgic Infuser&r and &aSteel Casing&r."
+		"Use ANY of the 4 Tier 1 paths (&aActually Additions&r, &bEnder IO&r, &6Create&r, or &cNeo Vitae&r) to craft your first &aMetallurgic Infuser&r and &aSteel Casing&r!"
 		""
-		"&6Reward:&r Unlocks &a6 Force-Loaded Chunks&r for your FTB Team so your Tier 2 factories can run while you explore!"
+		"&6Reward:&r Unlocks &a6 Force-Loaded Chunks&r for your FTB Team so your Tier 2 factories run while you explore!"
 	]
-	quest.1000000000000031.quest_subtitle: "Metallurgic Infuser \\& Steel Casing (+6 Force-Load Chunks!)"
+	quest.1000000000000031.quest_subtitle: "Any Path Unlocks Mekanism (+6 Force-Load Chunks!)"
 	quest.1000000000000031.title: "Tier 1 Complete: Enter Mekanism"
 	quest.100000000000004C.quest_desc: [
 		"Craft an &aEnrichment Chamber&r and &aWind/Heat/Solar Generators&r."
-		"In ProgTech, Enrichment processes &e2 Raw Ore -> 3 Dust (1.5x)&r — a clear step above Create's 1.33x."
+		"In ProgTech, Enrichment processes &e1 Raw Ore -> 2 Dust (2.0x)&r — clean, classic ore doubling right at Tier 2!"
 	]
-	quest.100000000000004C.quest_subtitle: "Mekanism Processing Begins"
-	quest.100000000000004C.title: "1.5x Ore Enrichment"
+	quest.100000000000004C.quest_subtitle: "True 2.0x Ore Doubling!"
+	quest.100000000000004C.title: "2.0x Ore Enrichment"
 	quest.100000000000004D.quest_desc: [
 		"Build a classic &6QuarryPlus&r with Land Markers for nostalgic Tekkit-style frame-and-drill mining."
 		"Pipe its output visibly into your Mekanism Enrichment line!"
@@ -158,32 +163,32 @@
 	quest.100000000000004E.quest_subtitle: "CC: Tweaked + CC:C Bridge"
 	quest.100000000000004E.title: "Lua Automation \\& Dashboards"
 	quest.100000000000004F.quest_desc: [
-		"Craft the &bEmpowerer&r and 4 &bDisplay Stands&r. Zapping crystals with 4 beams creates Empowered Crystals needed across Tiers 3-5 — and automating it with Pretty Pipes or Create is a great solo project!"
+		"&7(Optional AA Tech Path)&r Craft the &bEmpowerer&r and 4 &bDisplay Stands&r. Zapping crystals with 4 beams creates Empowered Crystals for AA-path Catalysts (or use Ender IO / Create / Neo Vitae instead!)."
 	]
-	quest.100000000000004F.quest_subtitle: "Actually Additions Catalyst Engine"
+	quest.100000000000004F.quest_subtitle: "Optional: AA Catalyst Engine"
 	quest.100000000000004F.title: "The Empowerer"
 	quest.1000000000000050.quest_desc: [
-		"Upgrade your Ara Vitae to Tier 3 and infuse a &aMekanism Steel Casing&r for the &cVeneficus Orb of Vitae&r."
-		"&aPro Tip:&r Pair &eExcessive Utilities Cursed Earth&r with a Blood Magic sacrifice setup (or Well of Suffering soon!) so your blood network fills passively!"
+		"&7(Optional Magic Path)&r Upgrade your Ara Vitae to Tier 3 for the &cVeneficus Orb of Vitae&r — unlocks &a2x Advanced Catalyst&r crafting!"
+		"&aPro Tip:&r Pair &eExcessive Utilities Cursed Earth&r with a Blood Magic sacrifice setup so your blood network fills passively."
 	]
-	quest.1000000000000050.quest_subtitle: "Orb Tier 3"
+	quest.1000000000000050.quest_subtitle: "Optional: Orb Tier 3 (2x Catalyst Bonus)"
 	quest.1000000000000050.title: "Veneficus Orb \\& Automated Blood"
 	quest.1000000000000051.quest_desc: [
 		"Venture into the Nether for Blaze Rods \\& Netherite Scrap and forge your &bNether Flux Blueprint&r."
-		"Remember: it is &anever consumed&r! Craft Stabilized Advanced Catalysts by hand (1x) or run a &6Create Sequenced Assembly&r belt with the Blueprint in a Deployer for &a2x output&r!"
+		"Remember: it is &anever consumed&r! Craft Stabilized Advanced Catalysts via &aAA&r or &bEnder IO&r (1x), or earn &a2x output&r with &6Create Sequenced Assembly&r or &cNeo Vitae&r!"
 	]
-	quest.1000000000000051.quest_subtitle: "First Option A Catalyst Seed"
+	quest.1000000000000051.quest_subtitle: "First Reusable Exploration Blueprint"
 	quest.1000000000000051.title: "Nether Flux Blueprint (Reusable)"
 	quest.1000000000000052.quest_desc: [
-		"Forge your first &cAdvanced Control Circuit&r to enter &eTier 3: Industrial \\& Magitech&r (2.0x Purification, Jetpack, Ender Quarry, Mining Turtles, and Raid 1!)."
+		"Forge your first &cAdvanced Control Circuit&r to enter &eTier 3: Industrial \\& Magitech&r (3.0x Purification, Jetpack, Ender Quarry, Mining Turtles, and Raid 1!)."
 	]
 	quest.1000000000000052.quest_subtitle: "Unlock Tier 3 (+6 Force-Load Chunks!)"
 	quest.1000000000000052.title: "Tier 2 Complete: Advanced Circuits"
 	quest.100000000000006C.quest_desc: [
-		"Build an Electrolytic Separator + &aPurification Chamber&r to double every single Raw Ore into 2 Clumps -> 2 Ingots!"
+		"Build an Electrolytic Separator + &aPurification Chamber&r to triple every Raw Ore into &a3 Clumps -> 3 Ingots (3.0x)&r!"
 	]
-	quest.100000000000006C.quest_subtitle: "Oxygen-Driven Processing"
-	quest.100000000000006C.title: "2.0x Ore Purification"
+	quest.100000000000006C.quest_subtitle: "Oxygen-Driven 3x Processing"
+	quest.100000000000006C.title: "3.0x Ore Purification"
 	quest.100000000000006D.quest_desc: [
 		"Craft the &aMekanism Jetpack&r (fuel it with Hydrogen from your Electrolytic Separator!). Essential mobility for building tall factories and dodging Raid 1 boss attacks!"
 	]
@@ -200,18 +205,18 @@
 	quest.100000000000006F.quest_subtitle: "CC: Tweaked Turtles"
 	quest.100000000000006F.title: "Programmable Turtles"
 	quest.1000000000000070.quest_desc: [
-		"Build a Tier 4 Ara Vitae and infuse an &cEmpowered Restonia Crystal Block&r to forge the &4Magus Orb of Vitae&r."
+		"&7(Optional Magic Path)&r Build a Tier 4 Ara Vitae to forge the &4Magus Orb of Vitae&r — unlocks &a2x Elite Catalyst&r crafting!"
 	]
-	quest.1000000000000070.quest_subtitle: "Orb Tier 4 (Empowered Tech -> Magic)"
+	quest.1000000000000070.quest_subtitle: "Optional: Orb Tier 4 (2x Catalyst Bonus)"
 	quest.1000000000000070.title: "Magus Orb of Vitae"
 	quest.1000000000000071.quest_desc: [
 		"Check the &6Co-op Raid Board&r chapter! Gear up in graded Osmium/Steel Silent Gear and defeat either the &eAncient Remnant&r or &cNetherite Monstrosity&r."
-		"Use their drop + Magus Orb to forge the reusable &bSovereign Core Blueprint&r and automate &bStabilized Elite Catalysts&r!"
+		"Use their drop to forge the reusable &bSovereign Core Blueprint&r and scale up &bStabilized Elite Catalysts&r via your preferred path!"
 	]
 	quest.1000000000000071.quest_subtitle: "Co-op Raid 1 Trophy -> Reusable Seed"
 	quest.1000000000000071.title: "Sovereign Core Blueprint"
 	quest.1000000000000072.quest_desc: [
-		"Craft your first &bElite Control Circuit&r! You've earned the Digital Age: &bRefined Storage 2&r, 3.0x Ore Injection, and Nuclear Fission."
+		"Craft your first &bElite Control Circuit&r! You've earned the Digital Age: &bRefined Storage 2&r, 4.0x Ore Injection, and Nuclear Fission."
 	]
 	quest.1000000000000072.quest_subtitle: "Unlock Tier 4 \\& Refined Storage 2 (+8 Force-Load Chunks!)"
 	quest.1000000000000072.title: "Tier 3 Complete: Elite Circuits"
@@ -222,10 +227,10 @@
 	quest.100000000000008B.quest_subtitle: "Refined Storage 2 + Local Wireless"
 	quest.100000000000008B.title: "Digital Storage Brain"
 	quest.100000000000008C.quest_desc: [
-		"Build a Thermal Evaporation Plant for Brine, convert it to Hydrogen Chloride, and run a &aChemical Injection Chamber&r for a clean &b3.0x raw ore yield&r!"
+		"Build a Thermal Evaporation Plant for Brine, convert it to Hydrogen Chloride, and run a &aChemical Injection Chamber&r for a clean &b4.0x raw ore yield&r!"
 	]
 	quest.100000000000008C.quest_subtitle: "Brine \\& Hydrogen Chloride"
-	quest.100000000000008C.title: "3.0x Chemical Injection"
+	quest.100000000000008C.title: "4.0x Chemical Injection"
 	quest.100000000000008D.quest_desc: [
 		"Construct a &aMekanism Fission Reactor&r and Industrial Turbine to generate huge power and Nuclear Waste -> &dPolonium Pellets&r."
 		""
@@ -234,9 +239,9 @@
 	quest.100000000000008D.quest_subtitle: "Fissile Fuel -> Polonium"
 	quest.100000000000008D.title: "Nuclear Fission (+ Lua SCRAM!)"
 	quest.100000000000008E.quest_desc: [
-		"Build a Tier 5 Ara Vitae and infuse an &bElite Control Circuit&r to unlock the &5Dominus Orb of Vitae&r."
+		"&7(Optional Magic Path)&r Build a Tier 5 Ara Vitae to unlock the &5Dominus Orb of Vitae&r — unlocks &a2x Ultimate Catalyst&r crafting!"
 	]
-	quest.100000000000008E.quest_subtitle: "Orb Tier 5"
+	quest.100000000000008E.quest_subtitle: "Optional: Orb Tier 5 (2x Catalyst Bonus)"
 	quest.100000000000008E.title: "Dominus Orb of Vitae"
 	quest.100000000000008F.quest_desc: [
 		"Gear up in Netherite/Ancient Metal/Refined Glowstone Silent Gear + Armored Jetpacks and tackle &cThe Harbinger&r or &5Ender Guardian&r!"
@@ -245,15 +250,15 @@
 	quest.100000000000008F.quest_subtitle: "Co-op Raid 2 Trophy -> Reusable Seed"
 	quest.100000000000008F.title: "Harbinger Matrix Blueprint"
 	quest.1000000000000090.quest_desc: [
-		"Craft your first &dUltimate Control Circuit&r! Tier 5 unlocks 4.5x Dissolution, Fusion, SPS Antimatter, Digital Miner, Entangloporter, Angel Ring, and the Capstone."
+		"Craft your first &dUltimate Control Circuit&r! Tier 5 unlocks 5.0x Dissolution (~11x w/ Fortune III), Fusion, SPS Antimatter, Digital Miner, Entangloporter, Angel Ring, and the Capstone."
 	]
 	quest.1000000000000090.quest_subtitle: "Enter Tier 5 Endgame (+16 Force-Load Chunks!)"
 	quest.1000000000000090.title: "Tier 4 Complete: Ultimate Circuits"
 	quest.10000000000000A8.quest_desc: [
-		"Complete Mekanism's full Sulfuric Acid -> Dissolution -> Washer -> Crystallizer line for a massive &d4.5x raw ore return&r!"
+		"Complete Mekanism's full Sulfuric Acid -> Dissolution -> Washer -> Crystallizer line for a massive &d5.0x raw ore return&r (~11x per ore block with Fortune III)!"
 	]
-	quest.10000000000000A8.quest_subtitle: "Peak Ore Processing"
-	quest.10000000000000A8.title: "4.5x Chemical Dissolution"
+	quest.10000000000000A8.quest_subtitle: "Peak 5x Raw Ore Processing"
+	quest.10000000000000A8.title: "5.0x Chemical Dissolution"
 	quest.10000000000000A9.quest_desc: [
 		"You've earned true end-game logistics: &dQuantum Entangloporters&r, &dDigital Miner&r, &dQuantum Quarry&r, and cross-dimensional RS2 networking."
 	]
@@ -265,12 +270,12 @@
 	quest.10000000000000AA.quest_subtitle: "Unlimited Power -> Antimatter Pellets"
 	quest.10000000000000AA.title: "Fusion \\& Antimatter (SPS)"
 	quest.10000000000000AB.quest_desc: [
-		"Infuse an &dAntimatter Pellet&r in a Tier 6 Ara Vitae to forge the pinnacle &6Divinus Orb of Vitae&r."
+		"Infuse an &dAntimatter Pellet&r in a Tier 6 Ara Vitae to forge the pinnacle &6Divinus Orb of Vitae&r — required for the Endgame Capstone!"
 	]
-	quest.10000000000000AB.quest_subtitle: "Orb Tier 6 (Antimatter -> Magic)"
+	quest.10000000000000AB.quest_subtitle: "Orb Tier 6 (Capstone Bridge)"
 	quest.10000000000000AB.title: "Divinus Orb of Vitae"
 	quest.10000000000000AC.quest_desc: [
-		"Combine Ignitium, Antimatter, Divinus Orb, and your Armored Jetpack into the &6Angel Ring&r! Remember to build a &b64 GP Grid Power network&r (Mills or Dragon Egg Mill) to keep it powered."
+		"Combine Ignitium, Antimatter, Ultimate Circuits, and your Armored Jetpack into the &6Angel Ring&r! Remember to build a &b64 GP Grid Power network&r (Mills or Dragon Egg Mill) to keep it powered."
 		"Tip: You can still swap between all 6 cosmetic wing styles!"
 	]
 	quest.10000000000000AC.quest_subtitle: "64 Grid Power + Endgame Craft"
@@ -316,9 +321,9 @@
 	quest.10000000000000C3.quest_subtitle: "Tier 5 Titan — Frosted Prison"
 	quest.10000000000000C3.title: "Raid 3C: Maledictus"
 	quest.10000000000000C4.quest_desc: [
-		"Unite Ultimate Circuits, Create Precision Mechanisms, Empowered Emeradic Blocks, Refined Obsidian, Azure Electrum, and Tabula Aetherea into the &bSingularity Chassis&r."
+		"Unite all paths for the grand finale: Ultimate Circuits, Create Precision Mechanisms, Empowered Emeradic Blocks, Ender IO Octadic Capacitors, Refined Obsidian, and Tabula Aetherea into the &bSingularity Chassis&r."
 	]
-	quest.10000000000000C4.quest_subtitle: "Industrial Masterwork"
+	quest.10000000000000C4.quest_subtitle: "All Paths Unite!"
 	quest.10000000000000C4.title: "Singularity Chassis"
 	quest.10000000000000C5.quest_desc: [
 		"Forge &6&lThe ProgTech Singularity&r by combining your Singularity Chassis, Antimatter, Polonium, Quantum Entangloporter, Divinus Orb of Vitae, and trophies from Ignis, The Leviathan, and Maledictus!"

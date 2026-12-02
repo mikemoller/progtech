@@ -4,7 +4,7 @@
 	filename: "01_tier0_primitive"
 	group: "1000000000000002"
 	icon: {
-		id: "create:andesite_alloy"
+		id: "silentgear:blueprint_package"
 	}
 	id: "1000000000000011"
 	order_index: 1
@@ -46,6 +46,7 @@
 				"1000000000000012"
 			]
 			id: "1000000000000013"
+			optional: true
 			rewards: [
 				{
 					count: 8
@@ -74,13 +75,14 @@
 				}
 			]
 			x: 2.0d
-			y: -1.0d
+			y: -1.6d
 		}
 		{
 			dependencies: [
 				"1000000000000013"
 			]
 			id: "1000000000000014"
+			optional: true
 			rewards: [
 				{
 					count: 6
@@ -115,14 +117,15 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -1.0d
+			x: 4.2d
+			y: -1.6d
 		}
 		{
 			dependencies: [
 				"1000000000000012"
 			]
 			id: "1000000000000015"
+			optional: true
 			rewards: [
 				{
 					count: 4
@@ -150,13 +153,14 @@
 				}
 			]
 			x: 2.0d
-			y: 1.2d
+			y: 1.6d
 		}
 		{
 			dependencies: [
 				"1000000000000015"
 			]
 			id: "1000000000000016"
+			optional: true
 			rewards: [
 				{
 					id: "1000000000000025"
@@ -174,16 +178,15 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 1.2d
+			x: 4.2d
+			y: 1.6d
 		}
 		{
 			dependencies: [
-				"1000000000000014"
-				"1000000000000016"
+				"1000000000000012"
 			]
 			icon: {
-				id: "create:andesite_casing"
+				id: "minecraft:iron_ingot"
 			}
 			id: "1000000000000017"
 			shape: "octagon"
@@ -206,11 +209,20 @@
 			]
 			tasks: [
 				{
-					count: 4L
+					count: 16L
 					id: "1000000000000029"
 					item: {
 						count: 1
-						id: "create:andesite_casing"
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "10000000000000E1"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}

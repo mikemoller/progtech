@@ -1,1 +1,1 @@
-^^^§6§lProgTech §ev0.1.0 §8— §bLoading {"placeholder":"game_loading_progress"}%^^^
+^^^§6§lProgTech §ev0.2.0 §8— §bLoading {"placeholder":"game_loading_progress"}%^^^

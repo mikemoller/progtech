@@ -1,1 +1,1 @@
-^^^§6§lProgTech §ev0.1.0 §8• §bMC {"placeholder":"mcversion"} §8• §7NeoForge {"placeholder":"loaderver"} §8• §a{"placeholder":"loadedmods"} Mods^^^
+^^^§6§lProgTech §ev0.2.0 §8• §bMC {"placeholder":"mcversion"} §8• §7NeoForge {"placeholder":"loaderver"} §8• §a{"placeholder":"loadedmods"} Mods^^^

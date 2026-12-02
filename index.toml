@@ -10,7 +10,7 @@ hash = "acd64d1114f4a533b1a544bf79d1c23c6bdb9c7c023300409ac96cecdc2e1063"
 
 [[files]]
 file = "config/almostunified/unify.json"
-hash = "f6fdb2fd520de44d83fd1be29b48578caa73574e17ea1f10e2fe4512988152a4"
+hash = "9b2ba83c13225adddb5cdcb556fc9a135a3993c7041c47877ec11a7c76ee7613"
 
 [[files]]
 file = "config/createaddition-common.toml"
@@ -18,7 +18,7 @@ hash = "77a275d4c46decde3b4f88fc7ef826a1c7d3aad402ab45ec302cc424fb463c9f"
 
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
-hash = "e1293606ddb5a62656f134b6050f32d2cef527a8f5620515c7bfb23775d78619"
+hash = "3c4ea2d7bce0bee77d99c5fbd5b9d994bcce741679e789066cad9e255b3fcfa3"
 
 [[files]]
 file = "config/fancymenu/assets/progtech/badge_bg.png"
@@ -78,15 +78,15 @@ hash = "2a1ce24fd09bb4a60dd5773f1a386263e59886601baf1c5262c4a388b26fd62c"
 
 [[files]]
 file = "config/fancymenu/assets/progtech/version_loading.txt"
-hash = "0a42664f667ab3600a3cb830f8073a10e74d21234d8ecb673e7e0f948ccd40d4"
+hash = "ba818d2febfcf1942732d6cf74a5d91646686e4622dd11c231d51bad77b7033a"
 
 [[files]]
 file = "config/fancymenu/assets/progtech/version_pause.txt"
-hash = "a3854f0ce9b921d6e7c8d58dd70cd6fd528df5cf5d2081f6af7ce23f6d7c06cd"
+hash = "e5bf4c6fc017b9128d3f1dba5edeb39ddaac4f1c0335b87d4107ba8f9d34cc65"
 
 [[files]]
 file = "config/fancymenu/assets/progtech/version_title.txt"
-hash = "200c3db411262d15816f7b1ebc656698919ea4c086e1e79bbe6726f6791e3a4e"
+hash = "eff61c05379d0da1cee76c5d11fb2a81a6564eab77d54fe87c100f1445a30807"
 
 [[files]]
 file = "config/fancymenu/customization/progtech_loading_screen.txt"
@@ -102,7 +102,7 @@ hash = "be9bd8464580ed2f881c54d29dd6b0636c8d7f349281d28ad36cbc3ec4ccb039"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "e6fa18503d527b30307e3b19992c6d996022f7a54f47bf1dbb817a4f9d2fa831"
+hash = "ddd71e3975585741e4234dc5f36fc06cf63bb41fe57aa8c7bf06591fe0414398"
 
 [[files]]
 file = "config/ftbbackups3-common.toml"
@@ -118,27 +118,27 @@ hash = "e1c652792bdc246ec64c9da8b96d6fd4af7d7af4b02475dc2147354afdb2a9e0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_tier0_primitive.snbt"
-hash = "5a3e5be2f21816818d30b8372b7a198164689744fd94800305e8093c32c18d67"
+hash = "8c27cffdaaba39792a059d4dca534299060ea90ea751405caf696400c8b93220"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_tier1_mechanical.snbt"
-hash = "9278f4d8b94460b7f706bc7152c8c8581f151fae75011dc16e09b7784fcf7d81"
+hash = "62cc964e67a63bda6f190fa1dce6f270d27b6aa42904d727796e53d57b3af41d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_tier2_basic_electric.snbt"
-hash = "3dd1d8099159f5d94ae29ba8c170ddcb8f82fb3e771a626009905f324416a689"
+hash = "c584b2ec258c9ec27ed6bb0d95706266e20933ec835211fa3188da2073adeace"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_tier3_industrial.snbt"
-hash = "35965eea4657c166e0c3cf51d6b2fd6f24c6ff3f17bcbdb09dedd439fb2451fa"
+hash = "189776bfd943ce375785fd96ab347ce71c78fd6bbb2c737e2f6d7ca654ab31a1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/05_tier4_digital_nuclear.snbt"
-hash = "1606bbc471eb6b96048adf2e00d26136db2b7f549134d9c049a338fc6b9c5210"
+hash = "912663496fd69b1053342881e4aafeec848d579b159868faab541b6c4e7a42c4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/06_tier5_endgame.snbt"
-hash = "cce3b7b72675b611df21d582078ae761700f74b723edb8e4837fc44bbe410f67"
+hash = "d199378807395e2da04dfa2272ceb622650b591155c17173ed14e6a5320c6e86"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/07_coop_raids_capstone.snbt"
@@ -150,7 +150,7 @@ hash = "15f51b3a910a14d33feab1f5336f37f86038f897342bc1343593e321d5fe9a32"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8550b6b0258f35e62b3011bfbdcafa5a0cbb2a77a9e6cbe5620136cea17a6996"
+hash = "89e9cfed0196fb11bb0b8ae2b9f808c0bda861c9dc7e72c0fe51b5183387f8f5"
 
 [[files]]
 file = "config/progtech/progtech-icon.png"
@@ -158,7 +158,7 @@ hash = "578325c60618497a14214f7196290a11b2e1553fa897a00f60725756075e201d"
 
 [[files]]
 file = "config/progtech/version.txt"
-hash = "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67"
+hash = "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
 
 [[files]]
 file = "defaultconfigs/ftbchunks-world.snbt"
@@ -214,15 +214,15 @@ hash = "fd38e27653235df874b90a7c383152df437f3657cc54a3daa896d9d00a04e297"
 
 [[files]]
 file = "kubejs/server_scripts/01_tier_gates.js"
-hash = "f7583d7da656dabdb281713b97b8210ebf7751874c059f763362626ab9daf13f"
+hash = "354a867400a7743b451c4410f01478d354ba081f8be34ced706161b22ac8891f"
 
 [[files]]
 file = "kubejs/server_scripts/02_xu_and_aa_balance.js"
-hash = "b70356b8984611afc2a7bf2c002e575af52cbb65aa9b7b3c0a88b9043c5a4326"
+hash = "ecf117006cd78d00ff41afd40049cabcb367ca5aa005348b0d59d2ba8122066f"
 
 [[files]]
 file = "kubejs/server_scripts/03_ore_processing_curve.js"
-hash = "d71c153b7b84f3073d05e0b591ca142fdb690c10d9207d762cbb598253013476"
+hash = "6238ac2e34b62be8e985342cf9b0f9d6e199164a5cc2b1f4e6d2c327c947cad7"
 
 [[files]]
 file = "kubejs/server_scripts/04_first_join_quests.js"
@@ -230,7 +230,7 @@ hash = "d99e96213093c6f1cdf290911e7d851c53c78e4013284894a19a26b86af4c702"
 
 [[files]]
 file = "kubejs/startup_scripts/00_progtech_version.js"
-hash = "3e714b52d3cd6aa5cbdb57312f114e504af43e288e56fb44537ec3ea897fc38e"
+hash = "996e7540dd74a672744b0046727e2ec2fbe65623e3f849e62b03baafb6915efa"
 
 [[files]]
 file = "kubejs/startup_scripts/progtech_items.js"
@@ -334,6 +334,11 @@ metafile = true
 [[files]]
 file = "mods/emi.pw.toml"
 hash = "67bb77eae0b644960be3b1074178ceb5d54facbb42f326981b9d94625238a54a"
+metafile = true
+
+[[files]]
+file = "mods/enderio.pw.toml"
+hash = "f0482bc4672da66931ed8b0ddcf734461f85066c4fc85d2a787594efd8756d41"
 metafile = true
 
 [[files]]

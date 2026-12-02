@@ -7,4 +7,4 @@ B:show_debug_overlay = 'false';
 B:show_custom_window_icon = 'true';
 S:custom_window_icon_16 = '/config/fancymenu/assets/progtech/icon_16.png';
 S:custom_window_icon_32 = '/config/fancymenu/assets/progtech/icon_32.png';
-S:custom_window_title = 'ProgTech v0.1.0 — Minecraft 1.21.1';
+S:custom_window_title = 'ProgTech v0.2.0 — Minecraft 1.21.1';

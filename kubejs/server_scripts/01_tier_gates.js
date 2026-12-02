@@ -1,59 +1,19 @@
-// ProgTech Server Script 01: Core Tier Gates, Neo Vitae <-> Tech Weave, Option A Reusable Catalysts, and Capstone
-// Verified against 1.21.1 NeoForge mod JARs (Create 6.0.10, Mekanism 10.7.19.85, AA 1.3.26, Neo Vitae 1.1.54, RS2 2.0.9, Cataclysm 3.33, QuarryPlus 21.1.170, CC 1.122.0)
+// ProgTech Server Script 01: Multi-Path Tier Gates, Reusable Blueprints & Catalysts, and Capstone
+// Verified against 1.21.1 NeoForge mod JARs (Create 6.0.10, Ender IO 8.2.14-beta, Mekanism 10.7.19.85,
+// AA 1.3.26, Neo Vitae 1.1.54, RS2 2.0.9, Cataclysm 3.33, QuarryPlus 21.1.170, CC 1.122.0)
+//
+// Design philosophy:
+// - 4 Playstyle Paths (Classic Tech: AA/Ender IO -> Mekanism | Create Mechanical | Neo Vitae Magic | Raider/Explorer)
+// - Create and Neo Vitae are 100% optional through Tiers 0-4 (each offers alternate tier recipes & 2x catalyst yields)
+// - Reusable Exploration & Boss Blueprints gate Tiers 3, 4, and 5 so raiding stays central
+// - All paths unite in Tier 5 for the Endgame Capstone: The ProgTech Singularity
 
 ServerEvents.recipes(event => {
   // =========================================================================
-  // 1. TWO-WAY WEAVE: NEO VITAE ORBS REQUIRE PREVIOUS TIER TECH
+  // 1. NEO VITAE ORB T6 CAPSTONE BRIDGE (ORBS T1-T5 STAY STOCK / SOLO-FRIENDLY)
   // =========================================================================
-  // Orb T2 (Discipulus / Apprentice): Create Brass Block (Tier 1 -> Magic)
-  event.remove({ id: 'neovitae:ara_vitae/apprentice_blood_orb' })
-  event.custom({
-    type: 'neovitae:ara_vitae_recipe',
-    bloodNeeded: 5000,
-    craftSpeed: 5,
-    drainSpeed: 5,
-    input: { item: 'create:brass_block' },
-    minTier: 1,
-    output: { count: 1, id: 'neovitae:blood_orb_apprentice' }
-  }).id('progtech:ara_vitae/apprentice_blood_orb')
-
-  // Orb T3 (Veneficus / Magician): Mekanism Steel Casing (Tier 2 -> Magic)
-  event.remove({ id: 'neovitae:ara_vitae/magician_blood_orb' })
-  event.custom({
-    type: 'neovitae:ara_vitae_recipe',
-    bloodNeeded: 25000,
-    craftSpeed: 20,
-    drainSpeed: 20,
-    input: { item: 'mekanism:steel_casing' },
-    minTier: 2,
-    output: { count: 1, id: 'neovitae:blood_orb_magician' }
-  }).id('progtech:ara_vitae/magician_blood_orb')
-
-  // Orb T4 (Magus / Master): Actually Additions Empowered Restonia Block (Tier 3 -> Magic)
-  event.remove({ id: 'neovitae:ara_vitae/master_blood_orb' })
-  event.custom({
-    type: 'neovitae:ara_vitae_recipe',
-    bloodNeeded: 40000,
-    craftSpeed: 25,
-    drainSpeed: 20,
-    input: { item: 'actuallyadditions:empowered_restonia_crystal_block' },
-    minTier: 3,
-    output: { count: 1, id: 'neovitae:blood_orb_master' }
-  }).id('progtech:ara_vitae/master_blood_orb')
-
-  // Orb T5 (Dominus / Archmage): Mekanism Elite Control Circuit (Tier 4 -> Magic)
-  event.remove({ id: 'neovitae:ara_vitae/archmage_blood_orb' })
-  event.custom({
-    type: 'neovitae:ara_vitae_recipe',
-    bloodNeeded: 80000,
-    craftSpeed: 50,
-    drainSpeed: 40,
-    input: { item: 'mekanism:elite_control_circuit' },
-    minTier: 4,
-    output: { count: 1, id: 'neovitae:blood_orb_archmage' }
-  }).id('progtech:ara_vitae/archmage_blood_orb')
-
-  // Orb T6 (Divinus / Transcendent): Mekanism Antimatter Pellet (Tier 5 -> Magic)
+  // Magic players can progress Neo Vitae Orbs T1-T5 independently without tech bottlenecks.
+  // Only Orb T6 (Divinus / Transcendent) bridges into Antimatter for the Endgame Capstone.
   event.remove({ id: 'neovitae:ara_vitae/transcendent_blood_orb' })
   event.custom({
     type: 'neovitae:ara_vitae_recipe',
@@ -66,346 +26,486 @@ ServerEvents.recipes(event => {
   }).id('progtech:ara_vitae/transcendent_blood_orb')
 
   // =========================================================================
-  // 2. TIER 1 -> TIER 2 GATE: CREATE + ACTUALLY ADDITIONS + ORB T2 -> MEKANISM
+  // 2. TIER 1 -> TIER 2 GATE: CHOOSE YOUR PATH INTO MEKANISM (2.0x ORE DOUBLING)
   // =========================================================================
+  // 4 alternate recipes for Metallurgic Infuser & Steel Casing:
+  //   - Actually Additions (fast early crystals)
+  //   - Ender IO (classic Void Chassis + Conductive Alloy)
+  //   - Create (optional Mechanical / Brass path)
+  //   - Neo Vitae (optional Blood Magic path)
   event.remove({ id: 'mekanism:metallurgic_infuser' })
+
+  // Path 1A: Actually Additions
+  event.shaped('mekanism:metallurgic_infuser', [
+    'IRI',
+    'OFO',
+    'IEI'
+  ], {
+    I: '#c:ingots/iron',
+    R: 'actuallyadditions:restonia_crystal',
+    O: '#c:ingots/osmium',
+    F: 'minecraft:furnace',
+    E: 'actuallyadditions:enori_crystal'
+  }).id('progtech:tier2/metallurgic_infuser_aa')
+
+  // Path 1B: Ender IO
+  event.shaped('mekanism:metallurgic_infuser', [
+    'ICI',
+    'OFO',
+    'BVB'
+  ], {
+    I: '#c:ingots/iron',
+    C: 'enderio:conductive_alloy_ingot',
+    O: '#c:ingots/osmium',
+    F: 'minecraft:furnace',
+    B: 'enderio:basic_capacitor',
+    V: 'enderio:void_chassis'
+  }).id('progtech:tier2/metallurgic_infuser_eio')
+
+  // Path 2: Create (Optional)
   event.shaped('mekanism:metallurgic_infuser', [
     'ABA',
-    'RFR',
-    'COC'
+    'OFO',
+    'ABA'
   ], {
     A: 'create:andesite_alloy',
     B: '#c:ingots/brass',
-    R: 'actuallyadditions:restonia_crystal',
+    O: '#c:ingots/osmium',
+    F: 'minecraft:furnace'
+  }).id('progtech:tier2/metallurgic_infuser_create')
+
+  // Path 3: Neo Vitae (Optional)
+  event.shaped('mekanism:metallurgic_infuser', [
+    'ISI',
+    'OFO',
+    'IKI'
+  ], {
+    I: '#c:ingots/iron',
+    S: 'neovitae:tabula_rasa',
+    O: '#c:ingots/osmium',
     F: 'minecraft:furnace',
-    C: 'actuallyadditions:enori_crystal',
-    O: 'neovitae:blood_orb_apprentice'
-  }).keepIngredient('neovitae:blood_orb_apprentice').id('progtech:tier2/metallurgic_infuser')
+    K: 'neovitae:blood_orb_apprentice'
+  }).keepIngredient('neovitae:blood_orb_apprentice').id('progtech:tier2/metallurgic_infuser_magic')
 
   event.remove({ id: 'mekanism:steel_casing' })
+
+  // Path 1A: Actually Additions
   event.shaped('mekanism:steel_casing', [
-    'SBE',
-    'BGB',
-    'EBO'
+    'SGE',
+    'GOG',
+    'EGS'
+  ], {
+    S: '#c:ingots/steel',
+    G: '#c:glass_blocks',
+    E: 'actuallyadditions:enori_crystal',
+    O: '#c:ingots/osmium'
+  }).id('progtech:tier2/steel_casing_aa')
+
+  // Path 1B: Ender IO
+  event.shaped('mekanism:steel_casing', [
+    'SOS',
+    'CVC',
+    'SOS'
+  ], {
+    S: '#c:ingots/steel',
+    O: '#c:ingots/osmium',
+    C: 'enderio:conductive_alloy_ingot',
+    V: 'enderio:void_chassis'
+  }).id('progtech:tier2/steel_casing_eio')
+
+  // Path 2: Create (Optional)
+  event.shaped('mekanism:steel_casing', [
+    'SBS',
+    'ACA',
+    'SBS'
   ], {
     S: '#c:ingots/steel',
     B: '#c:ingots/brass',
-    E: 'actuallyadditions:enori_crystal',
-    G: '#c:ingots/osmium',
-    O: 'neovitae:blood_orb_apprentice'
-  }).keepIngredient('neovitae:blood_orb_apprentice').id('progtech:tier2/steel_casing')
+    A: 'create:andesite_casing',
+    C: '#c:ingots/osmium'
+  }).id('progtech:tier2/steel_casing_create')
 
-  event.remove({ id: 'mekanism:enrichment_chamber' })
-  event.shaped('mekanism:enrichment_chamber', [
-    'PCP',
-    'ASA',
-    'PCP'
+  // Path 3: Neo Vitae (Optional)
+  event.shaped('mekanism:steel_casing', [
+    'SRS',
+    'BOB',
+    'SKS'
   ], {
-    P: 'actuallyadditions:palis_crystal',
-    C: 'mekanism:basic_control_circuit',
-    A: 'mekanism:alloy_infused',
-    S: 'mekanism:steel_casing'
-  }).id('progtech:tier2/enrichment_chamber')
+    S: '#c:ingots/steel',
+    R: 'neovitae:tabula_rasa',
+    B: '#c:glass_blocks',
+    O: '#c:ingots/osmium',
+    K: 'neovitae:blood_orb_apprentice'
+  }).keepIngredient('neovitae:blood_orb_apprentice').id('progtech:tier2/steel_casing_magic')
 
   // =========================================================================
-  // 3. OPTION A: REUSABLE BLUEPRINT SEEDS & CATALYST REPLICATION
+  // 3. OPTION A: REUSABLE BLUEPRINT SEEDS & MULTI-PATH CATALYST REPLICATION
   // =========================================================================
-  // --- Tier 2 -> 3: Nether Flux Blueprint ---
+  // --- Tier 2 -> 3: Nether Flux Blueprint (Nether Fortress + Ancient Debris) ---
   event.shaped('progtech:nether_structure_blueprint', [
-    'BQR',
-    'QOQ',
-    'RQB'
+    'BQS',
+    'QCQ',
+    'SQB'
   ], {
     B: 'minecraft:blaze_rod',
     Q: 'minecraft:netherite_scrap',
-    R: 'actuallyadditions:restonia_crystal',
-    O: 'neovitae:blood_orb_magician'
-  }).keepIngredient('neovitae:blood_orb_magician').id('progtech:blueprint/nether_flux')
+    S: '#c:ingots/steel',
+    C: 'mekanism:basic_control_circuit'
+  }).id('progtech:blueprint/nether_flux')
 
-  // Solo-friendly crafting (1x output, blueprint NEVER consumed)
+  // Stabilized Advanced Catalyst: AA Tech Path (1x, blueprint kept)
   event.shaped('progtech:stabilized_advanced_catalyst', [
     'ABA',
-    'CTC',
-    'APA'
+    'DCD',
+    'ASA'
   ], {
     A: 'mekanism:alloy_infused',
     B: 'progtech:nether_structure_blueprint',
-    C: 'actuallyadditions:diamatine_crystal',
-    T: 'neovitae:tabula_robur',
-    P: 'create:precision_mechanism'
-  }).keepIngredient('progtech:nether_structure_blueprint').id('progtech:catalyst/advanced_craft')
+    D: 'actuallyadditions:diamatine_crystal',
+    C: 'actuallyadditions:restonia_crystal',
+    S: '#c:ingots/steel'
+  }).keepIngredient('progtech:nether_structure_blueprint').id('progtech:catalyst/advanced_aa')
 
-  // Automated Create Sequenced Assembly (2x yield bonus! Blueprint stays in Deployer via keepHeldItem)
+  // Stabilized Advanced Catalyst: Ender IO Tech Path (1x, blueprint kept)
+  event.shaped('progtech:stabilized_advanced_catalyst', [
+    'ABA',
+    'ECE',
+    'ADA'
+  ], {
+    A: 'mekanism:alloy_infused',
+    B: 'progtech:nether_structure_blueprint',
+    E: 'enderio:energetic_alloy_ingot',
+    C: 'enderio:double_layer_capacitor',
+    D: '#c:ingots/steel'
+  }).keepIngredient('progtech:nether_structure_blueprint').id('progtech:catalyst/advanced_eio')
+
+  // Stabilized Advanced Catalyst: Neo Vitae Magic Bonus (2x output, blueprint & orb kept!)
+  event.shaped('2x progtech:stabilized_advanced_catalyst', [
+    'ABA',
+    'TCT',
+    'AOA'
+  ], {
+    A: 'mekanism:alloy_infused',
+    B: 'progtech:nether_structure_blueprint',
+    T: 'neovitae:tabula_robur',
+    C: 'mekanism:basic_control_circuit',
+    O: 'neovitae:blood_orb_magician'
+  }).keepIngredient('progtech:nether_structure_blueprint').keepIngredient('neovitae:blood_orb_magician').id('progtech:catalyst/advanced_magic')
+
+  // Stabilized Advanced Catalyst: Create Sequenced Assembly Bonus (2x output, blueprint kept!)
   event.custom({
     type: 'create:sequenced_assembly',
-    ingredient: { item: 'neovitae:tabula_robur' },
+    ingredient: { item: 'create:brass_sheet' },
     loops: 2,
     results: [{ count: 2, id: 'progtech:stabilized_advanced_catalyst' }],
     sequence: [
       {
         type: 'create:deploying',
         ingredients: [
-          { item: 'neovitae:tabula_robur' },
+          { item: 'create:brass_sheet' },
           { item: 'mekanism:alloy_infused' }
         ],
-        results: [{ id: 'neovitae:tabula_robur' }]
+        results: [{ id: 'create:brass_sheet' }]
       },
       {
         type: 'create:deploying',
         ingredients: [
-          { item: 'neovitae:tabula_robur' },
-          { item: 'actuallyadditions:diamatine_crystal' }
+          { item: 'create:brass_sheet' },
+          { item: 'create:precision_mechanism' }
         ],
-        results: [{ id: 'neovitae:tabula_robur' }]
+        results: [{ id: 'create:brass_sheet' }]
       },
       {
         type: 'create:deploying',
         ingredients: [
-          { item: 'neovitae:tabula_robur' },
+          { item: 'create:brass_sheet' },
           { item: 'progtech:nether_structure_blueprint' }
         ],
         keepHeldItem: true,
-        results: [{ id: 'neovitae:tabula_robur' }]
+        results: [{ id: 'create:brass_sheet' }]
       },
       {
         type: 'create:pressing',
-        ingredients: [{ item: 'neovitae:tabula_robur' }],
-        results: [{ id: 'neovitae:tabula_robur' }]
+        ingredients: [{ item: 'create:brass_sheet' }],
+        results: [{ id: 'create:brass_sheet' }]
       }
     ],
-    transitional_item: { id: 'neovitae:tabula_robur' }
+    transitional_item: { id: 'create:brass_sheet' }
   }).id('progtech:catalyst/advanced_assembly')
 
   // --- Tier 3 -> 4: Raid 1 Blueprint (Ancient Remnant OR Netherite Monstrosity) ---
   event.shaped('progtech:raid_1_blueprint', [
-    'ERE',
-    'BOB',
-    'ERE'
+    'ARA',
+    'BCB',
+    'ARA'
   ], {
-    E: 'actuallyadditions:empowered_restonia_crystal',
+    A: 'mekanism:alloy_reinforced',
     R: 'cataclysm:remnant_skull',
     B: 'cataclysm:ancient_metal_ingot',
-    O: 'neovitae:blood_orb_master'
-  }).keepIngredient('neovitae:blood_orb_master').id('progtech:blueprint/raid_1_remnant')
+    C: 'mekanism:advanced_control_circuit'
+  }).id('progtech:blueprint/raid_1_remnant')
 
   event.shaped('progtech:raid_1_blueprint', [
-    'ERE',
-    'BOB',
-    'ERE'
+    'ARA',
+    'BCB',
+    'ARA'
   ], {
-    E: 'actuallyadditions:empowered_restonia_crystal',
+    A: 'mekanism:alloy_reinforced',
     R: 'cataclysm:monstrous_horn',
     B: 'cataclysm:lava_power_cell',
-    O: 'neovitae:blood_orb_master'
-  }).keepIngredient('neovitae:blood_orb_master').id('progtech:blueprint/raid_1_monstrosity')
+    C: 'mekanism:advanced_control_circuit'
+  }).id('progtech:blueprint/raid_1_monstrosity')
 
-  // Solo-friendly crafting (1x output, blueprint kept)
+  // Stabilized Elite Catalyst: AA Tech Path (1x, blueprint kept)
   event.shaped('progtech:stabilized_elite_catalyst', [
     'RBR',
-    'ETE',
-    'RCR'
+    'ECE',
+    'RPR'
   ], {
     R: 'mekanism:alloy_reinforced',
     B: 'progtech:raid_1_blueprint',
     E: 'actuallyadditions:empowered_diamatine_crystal',
-    T: 'neovitae:tabula_animata',
-    C: 'actuallyadditions:empowered_palis_crystal'
-  }).keepIngredient('progtech:raid_1_blueprint').id('progtech:catalyst/elite_craft')
+    C: 'actuallyadditions:empowered_restonia_crystal',
+    P: 'actuallyadditions:empowered_palis_crystal'
+  }).keepIngredient('progtech:raid_1_blueprint').id('progtech:catalyst/elite_aa')
 
-  // Automated Create Sequenced Assembly (2x yield bonus!)
+  // Stabilized Elite Catalyst: Ender IO Tech Path (1x, blueprint kept)
+  event.shaped('progtech:stabilized_elite_catalyst', [
+    'RBR',
+    'VCV',
+    'RDR'
+  ], {
+    R: 'mekanism:alloy_reinforced',
+    B: 'progtech:raid_1_blueprint',
+    V: 'enderio:vibrant_alloy_ingot',
+    C: 'enderio:octadic_capacitor',
+    D: 'enderio:dark_steel_ingot'
+  }).keepIngredient('progtech:raid_1_blueprint').id('progtech:catalyst/elite_eio')
+
+  // Stabilized Elite Catalyst: Neo Vitae Magic Bonus (2x output, blueprint & orb kept!)
+  event.shaped('2x progtech:stabilized_elite_catalyst', [
+    'RBR',
+    'TCT',
+    'ROR'
+  ], {
+    R: 'mekanism:alloy_reinforced',
+    B: 'progtech:raid_1_blueprint',
+    T: 'neovitae:tabula_animata',
+    C: 'mekanism:advanced_control_circuit',
+    O: 'neovitae:blood_orb_master'
+  }).keepIngredient('progtech:raid_1_blueprint').keepIngredient('neovitae:blood_orb_master').id('progtech:catalyst/elite_magic')
+
+  // Stabilized Elite Catalyst: Create Sequenced Assembly Bonus (2x output, blueprint kept!)
   event.custom({
     type: 'create:sequenced_assembly',
-    ingredient: { item: 'neovitae:tabula_animata' },
+    ingredient: { item: 'create:brass_sheet' },
     loops: 2,
     results: [{ count: 2, id: 'progtech:stabilized_elite_catalyst' }],
     sequence: [
       {
         type: 'create:deploying',
         ingredients: [
-          { item: 'neovitae:tabula_animata' },
+          { item: 'create:brass_sheet' },
           { item: 'mekanism:alloy_reinforced' }
         ],
-        results: [{ id: 'neovitae:tabula_animata' }]
+        results: [{ id: 'create:brass_sheet' }]
       },
       {
         type: 'create:deploying',
         ingredients: [
-          { item: 'neovitae:tabula_animata' },
-          { item: 'actuallyadditions:empowered_diamatine_crystal' }
+          { item: 'create:brass_sheet' },
+          { item: 'create:precision_mechanism' }
         ],
-        results: [{ id: 'neovitae:tabula_animata' }]
+        results: [{ id: 'create:brass_sheet' }]
       },
       {
         type: 'create:deploying',
         ingredients: [
-          { item: 'neovitae:tabula_animata' },
+          { item: 'create:brass_sheet' },
           { item: 'progtech:raid_1_blueprint' }
         ],
         keepHeldItem: true,
-        results: [{ id: 'neovitae:tabula_animata' }]
+        results: [{ id: 'create:brass_sheet' }]
       },
       {
         type: 'create:pressing',
-        ingredients: [{ item: 'neovitae:tabula_animata' }],
-        results: [{ id: 'neovitae:tabula_animata' }]
+        ingredients: [{ item: 'create:brass_sheet' }],
+        results: [{ id: 'create:brass_sheet' }]
       }
     ],
-    transitional_item: { id: 'neovitae:tabula_animata' }
+    transitional_item: { id: 'create:brass_sheet' }
   }).id('progtech:catalyst/elite_assembly')
 
   // --- Tier 4 -> 5: Raid 2 Blueprint (The Harbinger OR Ender Guardian) ---
   event.shaped('progtech:raid_2_blueprint', [
     'AEA',
-    'WOC',
+    'WCW',
     'AEA'
   ], {
     A: 'mekanism:alloy_atomic',
-    E: 'actuallyadditions:empowered_emeradic_crystal',
+    E: 'mekanism:elite_control_circuit',
     W: 'cataclysm:witherite_block',
-    C: 'actuallyadditions:empowered_void_crystal',
-    O: 'neovitae:blood_orb_archmage'
-  }).keepIngredient('neovitae:blood_orb_archmage').id('progtech:blueprint/raid_2_harbinger')
+    C: 'mekanism:teleportation_core'
+  }).id('progtech:blueprint/raid_2_harbinger')
 
   event.shaped('progtech:raid_2_blueprint', [
     'AEA',
-    'WOC',
+    'WCW',
     'AEA'
   ], {
     A: 'mekanism:alloy_atomic',
-    E: 'actuallyadditions:empowered_emeradic_crystal',
+    E: 'mekanism:elite_control_circuit',
     W: 'cataclysm:gauntlet_of_guard',
-    C: 'actuallyadditions:empowered_void_crystal',
-    O: 'neovitae:blood_orb_archmage'
-  }).keepIngredient('neovitae:blood_orb_archmage').id('progtech:blueprint/raid_2_guardian')
+    C: 'mekanism:teleportation_core'
+  }).id('progtech:blueprint/raid_2_guardian')
 
-  // Solo-friendly crafting (1x output, blueprint kept)
+  // Stabilized Ultimate Catalyst: AA Tech Path (1x, blueprint kept)
   event.shaped('progtech:stabilized_ultimate_catalyst', [
     'ABA',
-    'ETE',
+    'ECE',
     'AVA'
   ], {
     A: 'mekanism:alloy_atomic',
     B: 'progtech:raid_2_blueprint',
     E: 'actuallyadditions:empowered_emeradic_crystal',
-    T: 'neovitae:tabula_spiritus',
+    C: 'mekanism:elite_control_circuit',
     V: 'actuallyadditions:empowered_void_crystal'
-  }).keepIngredient('progtech:raid_2_blueprint').id('progtech:catalyst/ultimate_craft')
+  }).keepIngredient('progtech:raid_2_blueprint').id('progtech:catalyst/ultimate_aa')
 
-  // Automated Create Sequenced Assembly (2x yield bonus!)
+  // Stabilized Ultimate Catalyst: Ender IO Tech Path (1x, blueprint kept)
+  event.shaped('progtech:stabilized_ultimate_catalyst', [
+    'ABA',
+    'ECE',
+    'AVA'
+  ], {
+    A: 'mekanism:alloy_atomic',
+    B: 'progtech:raid_2_blueprint',
+    E: 'enderio:end_steel_ingot',
+    C: 'enderio:octadic_capacitor',
+    V: 'enderio:vibrant_crystal'
+  }).keepIngredient('progtech:raid_2_blueprint').id('progtech:catalyst/ultimate_eio')
+
+  // Stabilized Ultimate Catalyst: Neo Vitae Magic Bonus (2x output, blueprint & orb kept!)
+  event.shaped('2x progtech:stabilized_ultimate_catalyst', [
+    'ABA',
+    'TCT',
+    'AOA'
+  ], {
+    A: 'mekanism:alloy_atomic',
+    B: 'progtech:raid_2_blueprint',
+    T: 'neovitae:tabula_spiritus',
+    C: 'mekanism:elite_control_circuit',
+    O: 'neovitae:blood_orb_archmage'
+  }).keepIngredient('progtech:raid_2_blueprint').keepIngredient('neovitae:blood_orb_archmage').id('progtech:catalyst/ultimate_magic')
+
+  // Stabilized Ultimate Catalyst: Create Sequenced Assembly Bonus (2x output, blueprint kept!)
   event.custom({
     type: 'create:sequenced_assembly',
-    ingredient: { item: 'neovitae:tabula_spiritus' },
+    ingredient: { item: 'create:sturdy_sheet' },
     loops: 2,
     results: [{ count: 2, id: 'progtech:stabilized_ultimate_catalyst' }],
     sequence: [
       {
         type: 'create:deploying',
         ingredients: [
-          { item: 'neovitae:tabula_spiritus' },
+          { item: 'create:sturdy_sheet' },
           { item: 'mekanism:alloy_atomic' }
         ],
-        results: [{ id: 'neovitae:tabula_spiritus' }]
+        results: [{ id: 'create:sturdy_sheet' }]
       },
       {
         type: 'create:deploying',
         ingredients: [
-          { item: 'neovitae:tabula_spiritus' },
-          { item: 'actuallyadditions:empowered_emeradic_crystal' }
+          { item: 'create:sturdy_sheet' },
+          { item: 'create:precision_mechanism' }
         ],
-        results: [{ id: 'neovitae:tabula_spiritus' }]
+        results: [{ id: 'create:sturdy_sheet' }]
       },
       {
         type: 'create:deploying',
         ingredients: [
-          { item: 'neovitae:tabula_spiritus' },
+          { item: 'create:sturdy_sheet' },
           { item: 'progtech:raid_2_blueprint' }
         ],
         keepHeldItem: true,
-        results: [{ id: 'neovitae:tabula_spiritus' }]
+        results: [{ id: 'create:sturdy_sheet' }]
       },
       {
         type: 'create:pressing',
-        ingredients: [{ item: 'neovitae:tabula_spiritus' }],
-        results: [{ id: 'neovitae:tabula_spiritus' }]
+        ingredients: [{ item: 'create:sturdy_sheet' }],
+        results: [{ id: 'create:sturdy_sheet' }]
       }
     ],
-    transitional_item: { id: 'neovitae:tabula_spiritus' }
+    transitional_item: { id: 'create:sturdy_sheet' }
   }).id('progtech:catalyst/ultimate_assembly')
 
   // =========================================================================
-  // 4. MEKANISM CONTROL CIRCUIT GATES (TIER 2 -> 3 -> 4 -> 5)
+  // 4. MEKANISM CONTROL CIRCUIT GATES (BLUEPRINT-DRIVEN, PATH-AGNOSTIC)
   // =========================================================================
   event.remove({ id: 'mekanism:control_circuit/advanced' })
   event.shaped('mekanism:advanced_control_circuit', [
-    'AOA',
-    'BCB',
-    'AKA'
+    'AKA',
+    'ACA',
+    'AAA'
   ], {
     A: 'mekanism:alloy_infused',
-    O: 'neovitae:blood_orb_magician',
-    B: 'actuallyadditions:restonia_crystal',
-    C: 'mekanism:basic_control_circuit',
-    K: 'progtech:stabilized_advanced_catalyst'
-  }).keepIngredient('neovitae:blood_orb_magician').id('progtech:circuits/advanced')
+    K: 'progtech:stabilized_advanced_catalyst',
+    C: 'mekanism:basic_control_circuit'
+  }).id('progtech:circuits/advanced')
 
   event.remove({ id: 'mekanism:control_circuit/elite' })
   event.shaped('mekanism:elite_control_circuit', [
-    'ROR',
-    'ECE',
-    'RKR'
+    'RKR',
+    'RCR',
+    'RRR'
   ], {
     R: 'mekanism:alloy_reinforced',
-    O: 'neovitae:blood_orb_master',
-    E: 'actuallyadditions:empowered_palis_crystal',
-    C: 'mekanism:advanced_control_circuit',
-    K: 'progtech:stabilized_elite_catalyst'
-  }).keepIngredient('neovitae:blood_orb_master').id('progtech:circuits/elite')
+    K: 'progtech:stabilized_elite_catalyst',
+    C: 'mekanism:advanced_control_circuit'
+  }).id('progtech:circuits/elite')
 
   event.remove({ id: 'mekanism:control_circuit/ultimate' })
   event.shaped('mekanism:ultimate_control_circuit', [
-    'AOA',
-    'ECE',
-    'AKA'
+    'AKA',
+    'ACA',
+    'AAA'
   ], {
     A: 'mekanism:alloy_atomic',
-    O: 'neovitae:blood_orb_archmage',
-    E: 'actuallyadditions:empowered_emeradic_crystal',
-    C: 'mekanism:elite_control_circuit',
-    K: 'progtech:stabilized_ultimate_catalyst'
-  }).keepIngredient('neovitae:blood_orb_archmage').id('progtech:circuits/ultimate')
+    K: 'progtech:stabilized_ultimate_catalyst',
+    C: 'mekanism:elite_control_circuit'
+  }).id('progtech:circuits/ultimate')
 
   // =========================================================================
-  // 5. QUARRY, FLIGHT, COMPUTERS & REFINED STORAGE 2 GATES
+  // 5. QUARRY, FLIGHT, COMPUTERS & REFINED STORAGE 2 GATES (PATH-AGNOSTIC)
   // =========================================================================
-  // QuarryPlus (Tier 2): Steel + Basic Control Circuit + Enori Crystal
+  // QuarryPlus (Tier 2): Steel + Basic Control Circuit + Diamond Pickaxe + Steel Casing
   event.remove({ id: 'quarryplus:quarry' })
   event.shaped('quarryplus:quarry', [
     'SCS',
-    'EDE',
+    'RDR',
     'SMS'
   ], {
     S: '#c:ingots/steel',
     C: 'mekanism:basic_control_circuit',
-    E: 'actuallyadditions:enori_crystal',
+    R: 'minecraft:redstone_block',
     D: 'minecraft:diamond_pickaxe',
     M: 'mekanism:steel_casing'
   }).id('progtech:tier2/quarryplus')
 
-  // Chunk Destroyer (Tier 5): Ultimate Circuit + Ultimate Catalyst + Orb T5
+  // Chunk Destroyer (Tier 5): Ultimate Circuit + Ultimate Catalyst + QuarryPlus
   event.remove({ id: 'quarryplus:adv_quarry' })
   event.shaped('quarryplus:adv_quarry', [
     'UKU',
-    'QOQ',
+    'QAQ',
     'UAU'
   ], {
     U: 'mekanism:ultimate_control_circuit',
     K: 'progtech:stabilized_ultimate_catalyst',
     Q: 'quarryplus:quarry',
-    O: 'neovitae:blood_orb_archmage',
     A: 'mekanism:alloy_atomic'
-  }).keepIngredient('neovitae:blood_orb_archmage').id('progtech:tier5/chunk_destroyer')
+  }).id('progtech:tier5/chunk_destroyer')
 
-  // CC: Tweaked Computers (Tier 2) & Mining Turtles (Tier 3)
+  // CC: Tweaked Computers (Tier 2) & Mining Turtles (Tier 3/4)
   event.remove({ id: 'computercraft:computer_normal' })
   event.shaped('computercraft:computer_normal', [
     'SRS',
@@ -413,19 +513,19 @@ ServerEvents.recipes(event => {
     'SGS'
   ], {
     S: '#c:ingots/steel',
-    R: 'actuallyadditions:restonia_crystal',
+    R: 'minecraft:redstone',
     C: 'mekanism:basic_control_circuit',
     G: '#c:glass_panes'
   }).id('progtech:tier2/cc_computer')
 
   event.remove({ id: 'computercraft:turtle_normal' })
   event.shaped('computercraft:turtle_normal', [
-    'AEA',
+    'ASA',
     'CKC',
     'AMA'
   ], {
     A: 'mekanism:advanced_control_circuit',
-    E: 'actuallyadditions:empowered_enori_crystal',
+    S: '#c:ingots/steel',
     C: 'computercraft:computer_normal',
     K: 'progtech:stabilized_advanced_catalyst',
     M: '#c:chests/wooden'
@@ -444,16 +544,16 @@ ServerEvents.recipes(event => {
     M: '#c:chests/wooden'
   }).id('progtech:tier4/cc_turtle_advanced')
 
-  // Mekanism Jetpack (Tier 3 — never Tier 2)
+  // Mekanism Jetpack (Tier 3)
   event.remove({ id: 'mekanism:jetpack' })
   event.shaped('mekanism:jetpack', [
     'SCS',
-    'ETE',
+    'ATA',
     ' K '
   ], {
     S: '#c:ingots/steel',
     C: 'mekanism:advanced_control_circuit',
-    E: 'actuallyadditions:empowered_restonia_crystal',
+    A: 'mekanism:alloy_infused',
     T: 'mekanism:basic_chemical_tank',
     K: 'progtech:stabilized_advanced_catalyst'
   }).id('progtech:tier3/jetpack')
@@ -461,24 +561,23 @@ ServerEvents.recipes(event => {
   // Refined Storage 2 Core (Tier 4 — cathartic digital storage & local wireless)
   event.remove({ id: 'refinedstorage:controller' })
   event.shaped('refinedstorage:controller', [
-    'EDE',
+    'ERE',
     'KMK',
-    'EOE'
+    'ERE'
   ], {
     E: 'mekanism:elite_control_circuit',
-    D: 'actuallyadditions:empowered_diamatine_crystal',
+    R: 'mekanism:alloy_reinforced',
     K: 'progtech:stabilized_elite_catalyst',
-    M: 'refinedstorage:machine_casing',
-    O: 'neovitae:blood_orb_master'
-  }).keepIngredient('neovitae:blood_orb_master').id('progtech:tier4/rs2_controller')
+    M: 'refinedstorage:machine_casing'
+  }).id('progtech:tier4/rs2_controller')
 
   event.remove({ id: 'refinedstorage:wireless_transmitter' })
   event.shaped('refinedstorage:wireless_transmitter', [
-    ' P ',
+    ' R ',
     'EME',
     ' K '
   ], {
-    P: 'actuallyadditions:empowered_palis_crystal',
+    R: 'mekanism:alloy_reinforced',
     E: 'mekanism:elite_control_circuit',
     M: 'refinedstorage:machine_casing',
     K: 'progtech:stabilized_elite_catalyst'
@@ -516,30 +615,30 @@ ServerEvents.recipes(event => {
   event.shaped('mekanism:digital_miner', [
     'UKU',
     'SRS',
-    'TOT'
+    'TAT'
   ], {
     U: 'mekanism:ultimate_control_circuit',
     K: 'progtech:stabilized_ultimate_catalyst',
     S: 'mekanism:logistical_sorter',
     R: 'mekanism:robit',
     T: 'mekanism:teleportation_core',
-    O: 'neovitae:blood_orb_archmage'
-  }).keepIngredient('neovitae:blood_orb_archmage').id('progtech:tier5/digital_miner')
+    A: 'mekanism:alloy_atomic'
+  }).id('progtech:tier5/digital_miner')
 
   // =========================================================================
-  // 6. TIER 5 ENDGAME CAPSTONE: THE PROGTECH SINGULARITY
+  // 6. TIER 5 ENDGAME CAPSTONE: ALL PATHS UNITE FOR THE PROGTECH SINGULARITY
   // =========================================================================
   event.shaped('progtech:singularity_chassis', [
     'UPE',
     'RTR',
-    'AZU'
+    'OZU'
   ], {
     U: 'mekanism:ultimate_control_circuit',
     P: 'create:precision_mechanism',
     E: 'actuallyadditions:empowered_emeradic_crystal_block',
     R: '#c:ingots/refined_obsidian',
     T: 'neovitae:tabula_aetherea',
-    A: '#c:ingots/azure_electrum',
+    O: 'enderio:octadic_capacitor',
     Z: 'progtech:stabilized_ultimate_catalyst'
   }).id('progtech:capstone/singularity_chassis')
 

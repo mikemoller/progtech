@@ -1,12 +1,12 @@
 name = "ProgTech"
 author = "Mike"
-version = "0.1.0"
+version = "0.2.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "6de63ec2f9ec929221936688685862e5395741ec9e9f33b75ebf64c03706e067"
+hash = "b6b9e2cb5622301fef10588ae803c9b12d4ffca2ecc5f0972967071cd723230a"
 
 [versions]
 minecraft = "1.21.1"

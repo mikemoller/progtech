@@ -1,5 +1,6 @@
 // ProgTech Server Script 02: Excessive Utilities & Actually Additions Gates and Balance
-// Keeps Mekanism as the primary power/ore backbone and preserves visible logistics in Tiers 0-2.
+// Keeps Mekanism as the primary mid/late ore & power backbone while allowing fast early automation
+// via Actually Additions (Crusher/Powered Furnace/Reconstructor) and Ender IO (SAG Mill/Alloy Smelter).
 
 ServerEvents.recipes(event => {
   // =========================================================================
@@ -38,42 +39,39 @@ ServerEvents.recipes(event => {
   event.shaped('excessive_utilities:item_transfer_node', [
     ' C ',
     'PTP',
-    'SKR'
+    'SKS'
   ], {
     C: 'mekanism:advanced_control_circuit',
     P: 'excessive_utilities:transfer_pipe',
     T: '#c:chests/wooden',
     S: '#c:ingots/steel',
-    K: 'progtech:stabilized_advanced_catalyst',
-    R: 'actuallyadditions:restonia_crystal'
+    K: 'progtech:stabilized_advanced_catalyst'
   }).id('progtech:tier3/xu_item_transfer_node')
 
   event.remove({ output: 'excessive_utilities:fluid_transfer_node' })
   event.shaped('excessive_utilities:fluid_transfer_node', [
     ' C ',
     'PTP',
-    'SKB'
+    'SKS'
   ], {
     C: 'mekanism:advanced_control_circuit',
     P: 'excessive_utilities:transfer_pipe',
     T: 'minecraft:bucket',
     S: '#c:ingots/steel',
-    K: 'progtech:stabilized_advanced_catalyst',
-    B: 'actuallyadditions:palis_crystal'
+    K: 'progtech:stabilized_advanced_catalyst'
   }).id('progtech:tier3/xu_fluid_transfer_node')
 
   event.remove({ output: 'excessive_utilities:energy_transfer_node' })
   event.shaped('excessive_utilities:energy_transfer_node', [
     ' C ',
     'PTP',
-    'SKE'
+    'SKS'
   ], {
     C: 'mekanism:advanced_control_circuit',
     P: 'excessive_utilities:transfer_pipe',
     T: 'mekanism:basic_universal_cable',
     S: '#c:ingots/steel',
-    K: 'progtech:stabilized_advanced_catalyst',
-    E: 'actuallyadditions:empowered_restonia_crystal'
+    K: 'progtech:stabilized_advanced_catalyst'
   }).id('progtech:tier3/xu_energy_transfer_node')
 
   // Ender Quarry (Tier 3) + gated top upgrades (Tier 4/5)
@@ -88,20 +86,19 @@ ServerEvents.recipes(event => {
     K: 'progtech:stabilized_advanced_catalyst',
     Q: 'quarryplus:quarry',
     S: '#c:ingots/osmium',
-    D: 'actuallyadditions:empowered_diamatine_crystal'
+    D: 'mekanism:alloy_infused'
   }).id('progtech:tier3/ender_quarry')
 
   event.remove({ output: 'excessive_utilities:ender_quarry_speed_three_upgrade' })
   event.shaped('excessive_utilities:ender_quarry_speed_three_upgrade', [
-    'ECE',
+    'RCR',
     'KUK',
-    'ERE'
+    'RRR'
   ], {
-    E: 'actuallyadditions:empowered_restonia_crystal',
+    R: 'mekanism:alloy_reinforced',
     C: 'mekanism:elite_control_circuit',
     K: 'progtech:stabilized_elite_catalyst',
-    U: 'excessive_utilities:ender_quarry_speed_two_upgrade',
-    R: 'mekanism:alloy_reinforced'
+    U: 'excessive_utilities:ender_quarry_speed_two_upgrade'
   }).id('progtech:tier4/ender_quarry_speed_three')
 
   event.remove({ output: 'excessive_utilities:ender_quarry_world_hole_upgrade' })
@@ -123,15 +120,14 @@ ServerEvents.recipes(event => {
   event.shaped('excessive_utilities:quantum_quarry', [
     'UKU',
     'EQE',
-    'AOA'
+    'AAA'
   ], {
     U: 'mekanism:ultimate_control_circuit',
     K: 'progtech:stabilized_ultimate_catalyst',
     E: 'excessive_utilities:ender_core',
     Q: 'excessive_utilities:ender_quarry',
-    A: 'mekanism:alloy_atomic',
-    O: 'neovitae:blood_orb_archmage'
-  }).keepIngredient('neovitae:blood_orb_archmage').id('progtech:tier5/quantum_quarry')
+    A: 'mekanism:alloy_atomic'
+  }).id('progtech:tier5/quantum_quarry')
 
   event.remove({ output: 'excessive_utilities:quantum_quarry_actuator' })
   event.shaped('excessive_utilities:quantum_quarry_actuator', [
@@ -159,15 +155,14 @@ ServerEvents.recipes(event => {
   event.shaped('excessive_utilities:wireless_fe_battery', [
     'UKU',
     'TCT',
-    'AOA'
+    'AAA'
   ], {
     U: 'mekanism:ultimate_control_circuit',
     K: 'progtech:stabilized_ultimate_catalyst',
     T: 'mekanism:teleportation_core',
     C: 'mekanism:ultimate_energy_cube',
-    A: 'mekanism:alloy_atomic',
-    O: 'neovitae:blood_orb_archmage'
-  }).keepIngredient('neovitae:blood_orb_archmage').id('progtech:tier5/xu_wireless_fe_battery')
+    A: 'mekanism:alloy_atomic'
+  }).id('progtech:tier5/xu_wireless_fe_battery')
 
   event.shaped('excessive_utilities:wireless_fe_transmitter', [
     ' T ',
@@ -183,18 +178,17 @@ ServerEvents.recipes(event => {
   event.shaped('excessive_utilities:ender_transmitter', [
     'UKU',
     'ETE',
-    'AOA'
+    'AAA'
   ], {
     U: 'mekanism:ultimate_control_circuit',
     K: 'progtech:stabilized_ultimate_catalyst',
     E: 'excessive_utilities:ender_core',
     T: 'mekanism:teleportation_core',
-    A: 'mekanism:alloy_atomic',
-    O: 'neovitae:blood_orb_archmage'
-  }).keepIngredient('neovitae:blood_orb_archmage').id('progtech:tier5/xu_ender_transmitter')
+    A: 'mekanism:alloy_atomic'
+  }).id('progtech:tier5/xu_ender_transmitter')
 
   event.shaped('excessive_utilities:ender_receiver', [
-    'AOA',
+    'AAA',
     'ETE',
     'UKU'
   ], {
@@ -202,9 +196,8 @@ ServerEvents.recipes(event => {
     K: 'progtech:stabilized_ultimate_catalyst',
     E: 'excessive_utilities:ender_core',
     T: 'mekanism:teleportation_core',
-    A: 'mekanism:alloy_atomic',
-    O: 'neovitae:blood_orb_archmage'
-  }).keepIngredient('neovitae:blood_orb_archmage').id('progtech:tier5/xu_ender_receiver')
+    A: 'mekanism:alloy_atomic'
+  }).id('progtech:tier5/xu_ender_receiver')
 
   // Angel Ring (Tier 5 creative flight — keeps 64 GP runtime cost!)
   // Remove all 6 default unstable recipes while preserving the 6 cosmetic wing conversion recipes
@@ -219,23 +212,23 @@ ServerEvents.recipes(event => {
   event.shaped('excessive_utilities:angel_ring', [
     'IUI',
     'KAK',
-    'POJ'
+    'TJT'
   ], {
     I: 'cataclysm:ignitium_ingot',
     U: 'mekanism:ultimate_control_circuit',
     K: 'progtech:stabilized_ultimate_catalyst',
     A: 'mekanism:pellet_antimatter',
-    P: 'actuallyadditions:empowered_emeradic_crystal',
-    O: 'neovitae:blood_orb_transcendent',
+    T: 'mekanism:teleportation_core',
     J: 'mekanism:jetpack_armored'
-  }).keepIngredient('neovitae:blood_orb_transcendent').id('progtech:tier5/angel_ring')
+  }).id('progtech:tier5/angel_ring')
 
   // =========================================================================
-  // 4. ACTUALLY ADDITIONS: REMOVE COMPETING ORE/MINER/WIRELESS, WEAVE IN RECONS/EMPOWERER
+  // 4. ACTUALLY ADDITIONS: KEEP CRUSHER & ATOMIC RECONSTRUCTOR ACCESSIBLE IN TIER 1!
   // =========================================================================
+  // Crusher & Double Crusher are RE-ENABLED as fast early-electric 1.5x ore processing!
+  // Atomic Reconstructor keeps its stock Tier 1 recipe (no Create Brass gate!).
+  // Only competing quarry/wireless/oil-power shortcuts stay disabled.
   const aaDisabled = [
-    'actuallyadditions:crusher',
-    'actuallyadditions:crusher_double',
     'actuallyadditions:vertical_digger',
     'actuallyadditions:lens_of_the_miner',
     'actuallyadditions:oil_generator',
@@ -255,20 +248,7 @@ ServerEvents.recipes(event => {
   ]
   aaDisabled.forEach(item => event.remove({ output: item }))
 
-  // Atomic Reconstructor (Tier 1.5 — Brass + Andesite stepping stone into Mekanism!)
-  event.remove({ id: 'actuallyadditions:atomic_reconstructor' })
-  event.shaped('actuallyadditions:atomic_reconstructor', [
-    'ABA',
-    'RCR',
-    'ABA'
-  ], {
-    A: 'create:andesite_alloy',
-    B: '#c:ingots/brass',
-    R: 'minecraft:redstone',
-    C: 'actuallyadditions:iron_casing'
-  }).id('progtech:tier1/atomic_reconstructor')
-
-  // Empowerer (Tier 2.5/3 — bridges Basic Electric into Tier 3 Magitech!)
+  // Empowerer (Tier 2 — unlocks alongside Mekanism Basic Electric!)
   event.remove({ id: 'actuallyadditions:empowerer' })
   event.shaped('actuallyadditions:empowerer', [
     ' R ',

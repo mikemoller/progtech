@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/banner.png" alt="ProgTech — 1.21.1 NeoForge Tech & Magitech Modpack" width="100%" />
+<img src="docs/assets/banner.png" alt="ProgTech â€” 1.21.1 NeoForge Tech & Magitech Modpack" width="100%" />
 
 <br />
 
@@ -9,23 +9,23 @@
 # ProgTech
 
 **A lean, tactile tech-and-magitech progression modpack for Minecraft 1.21.1 NeoForge**  
-*Built for solo play and small-group co-op — from hand-cranks and glass pipes to Fusion, Antimatter, and the ProgTech Singularity.*
+*Built for solo play and small-group co-op â€” from hand-cranks and glass pipes to Fusion, Antimatter, and the ProgTech Singularity.*
 
-[![Version v0.1.0](https://img.shields.io/badge/Version-v0.1.0-C99D44?style=for-the-badge)](pack.toml)
+[![Version v0.2.0](https://img.shields.io/badge/Version-v0.2.0-C99D44?style=for-the-badge)](pack.toml)
 [![Minecraft 1.21.1](https://img.shields.io/badge/Minecraft-1.21.1-52A535?style=for-the-badge&logo=minecraft&logoColor=white)](https://www.minecraft.net/)
 [![NeoForge 21.1.268](https://img.shields.io/badge/NeoForge-21.1.268-D46A28?style=for-the-badge)](https://neoforged.net/)
 [![Java 21](https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white)](https://adoptium.net/)
-[![Mods 69](https://img.shields.io/badge/Mods-69%20(54%20both%20%7C%2015%20client)-6E56CF?style=for-the-badge)](#curated-modlist)
+[![Mods 70](https://img.shields.io/badge/Mods-70%20(55%20both%20%7C%2015%20client)-6E56CF?style=for-the-badge)](#curated-modlist)
 [![Packwiz](https://img.shields.io/badge/Managed%20with-packwiz-3B82F6?style=for-the-badge)](https://packwiz.infra.link/)
 [![Publish Packwiz](https://img.shields.io/github/actions/workflow/status/mikemoller/progtech/publish.yml?branch=main&style=for-the-badge&label=Pages%20%26%20CI)](https://github.com/mikemoller/progtech/actions/workflows/publish.yml)
 
-[Overview](#overview) •
-[Progression](#progression) •
-[Art Pack & Custom UI](#art-pack-custom-ui--version-tracking) •
-[Installation](#installation) •
-[Dedicated Server](#dedicated-server) •
-[Curated Modlist](#curated-modlist) •
-[Shaders & Performance](#shaders-resource-packs--performance) •
+[Overview](#overview) â€¢
+[Progression](#progression) â€¢
+[Art Pack & Custom UI](#art-pack-custom-ui--version-tracking) â€¢
+[Installation](#installation) â€¢
+[Dedicated Server](#dedicated-server) â€¢
+[Curated Modlist](#curated-modlist) â€¢
+[Shaders & Performance](#shaders-resource-packs--performance) â€¢
 [Repository & Maintenance](#repository--maintenance)
 
 </div>
@@ -34,16 +34,15 @@
 
 ## Overview
 
-**ProgTech** is a tightly curated **69-mod** progression pack focused on visible factory logistics, modular gear, Lua automation, and co-op boss raids — without kitchen-sink bloat or artificial grind multipliers.
+**ProgTech** is a tightly curated **70-mod** progression pack focused on multi-path automation, visible factory logistics, modular gear, Lua computers, and co-op boss raids â€” without kitchen-sink bloat or forced single-mod bottlenecks.
 
-- **Visible, Tactile Logistics** — Early invisible pipes and early wireless shortcuts are intentionally excluded. Move items visibly along **Create** belts, through **Pretty Pipes** glass tubes, and across **Mekanism** transporters before unlocking **Refined Storage 2** in Tier 4.
-- **Two-Way Tech & Magitech Weaving** — Custom **KubeJS** recipes weave **Create**, **Actually Additions** (Atomic Reconstructor & Empowerer), **Mekanism**, **Neo Vitae** (Blood Magic for 1.21.1), **CC: Tweaked**, and **Silent Gear** into one cohesive 6-tier progression.
-- **Reusable Blueprint Catalysts** — Defeating **L_Ender's Cataclysm** bosses or looting milestone structures unlocks reusable Blueprint seeds that are **never consumed**. Craft stabilized catalysts on demand (`1×`) or automate them with **Create Sequenced Assembly** (`2×`) so exploration unlocks the recipe and engineering scales the output.
-- **Smooth Raw Ore Processing Curve** — Every tier provides a clear, rewarding yield jump:  
-  `1.0×` Furnace → `1.2×` Millstone → `1.33×` Create Crush + Wash → `1.5×` Mek Enrichment → `2.0×` Mek Purification → `3.0×` Mek Injection → `4.5×` Mek Dissolution.
-- **Guided 8-Chapter FTB Quests Book** — Team-shared unlocks with **per-player item rewards**, **Lootr** personal dungeon chests, a dedicated **Co-op Raid Board & Capstone** chapter, and automatic team **FTB Chunks** force-load unlocks (`0 → 6 → 12 → 20 → 36`) at tier milestones.
-- **Custom Silent Gear Raid Materials** — Adds **Ancient Metal**, **Ignitium**, and **Cursium** materials via datapack alongside Silent Gear's Brass, Steel, Osmium, Refined Glowstone, and Refined Obsidian.
-- **Lean & Performance-First** — Cleanly split into **54 shared** and **15 client-only** mods, shipping with **Sodium**, **Iris**, **Colorwheel** (Create Flywheel + shader support), **Lithium**, **FerriteCore**, **ModernFix**, **ImmediatelyFast**, and **Entity Culling**.
+- **Four Playstyle Paths** â€” Progress through Tiers 0â€“4 your way: **Classic Tech** (**Actually Additions** & **Ender IO** â†’ **Mekanism**), **Mechanical** (**Create** â€” 100% optional), **Magitech** (**Neo Vitae** â€” 100% optional until the Capstone), and **Explorer/Raider** (**Silent Gear** & **Cataclysm**). All paths converge on the final **ProgTech Singularity**.
+- **Reusable Blueprint Catalysts** â€” Nether exploration and **L_Ender's Cataclysm** boss drops unlock reusable Blueprint seeds that are **never consumed**. Craft stabilized catalysts via AA or Ender IO (`1Ã—`), or earn a **`2Ã—` bonus** with **Create Sequenced Assembly** or **Neo Vitae Blood Orbs**.
+- **Fast 2Ã— Ore Doubling, Deep 5Ã— Endgame Curve** â€” Reach early automation fast and scale stepwise (stacks with Fortune III's ~2.2Ã— raw ore!):  
+  `1.0Ã—` Furnace â†’ `1.2â€“1.33Ã—` Create *(opt.)* â†’ `1.5Ã—` **AA Crusher** â†’ `1.8Ã—+` **Ender IO SAG Mill** â†’ **`2.0Ã—` Mek Enrichment** â†’ `3.0Ã—` Mek Purification â†’ `4.0Ã—` Mek Injection â†’ **`5.0Ã—` Mek Dissolution** *(~11Ã— per ore block w/ Fortune III)*.
+- **Guided 8-Chapter FTB Quests Book** â€” Team-shared unlocks with **per-player item rewards**, **Lootr** personal dungeon chests, a dedicated **Co-op Raid Board & Capstone** chapter, and automatic team **FTB Chunks** force-load unlocks (`0 â†’ 6 â†’ 12 â†’ 20 â†’ 36`) at tier milestones.
+- **Custom Silent Gear Raid Materials** â€” Adds **Ancient Metal**, **Ignitium**, and **Cursium** materials via datapack alongside Silent Gear's Brass, Steel, Osmium, Refined Glowstone, and Refined Obsidian.
+- **Lean & Performance-First** â€” Cleanly split into **55 shared** and **15 client-only** mods, shipping with **Sodium**, **Iris**, **Colorwheel** (Create Flywheel + shader support), **Lithium**, **FerriteCore**, **ModernFix**, **ImmediatelyFast**, and **Entity Culling**.
 
 > [!NOTE]
 > Looking for the full game-design philosophy, recipe gates, and balance rationale? Read [DESIGN.md](DESIGN.md).
@@ -52,27 +51,27 @@
 
 ## Progression
 
-Progression spans **6 tiers** (**Tier 0 → Tier 5**) plus the endgame capstone craft: **The ProgTech Singularity**.
+Progression spans **6 tiers** (**Tier 0 â†’ Tier 5**) plus the endgame capstone craft: **The ProgTech Singularity**.
 
 | Tier | Raw Ore Yield | Logistics & Quarrying | Tech, Magic & Gear Highlights | Combat / Raid Milestone | Team Force-Loads |
 | :--- | :--- | :--- | :--- | :--- | :---: |
-| **0 · Primitive** | `1.0×` Furnace<br>`1.2×` Millstone | Create belts, chutes & funnels | Hand-cranks, Waterwheels, Silent Gear basics, **Neo Vitae** Orb T1 | Overworld & Dungeons & Taverns | `0` |
-| **1 · Mechanical** | `1.33×` Create Crush + Wash *(+ byproducts)* | **Pretty Pipes** glass tubes, Create Drills | Brass age, Sequenced Assembly, **Actually Additions** Atomic Reconstructor, Silent Gear Grader, Orb T2 | Early Dungeons & Nether Prep | `0` |
-| **2 · Basic Electric** | `1.5×` Mek Enrichment | Mekanism Transporters, **QuarryPlus** *(visible frame)* | Mekanism Generators, **CC: Tweaked**, Create Crafts & Additions, Steel Silent Gear, Orb T3 | Nether Structures *(first Reusable Blueprint)* | `6` |
-| **3 · Industrial & Magitech** | `2.0×` Mek Purification | **Ender Quarry**, XU Transfer Nodes, Mining Turtles | **AA Empowerer**, Mekanism Jetpack, **CC:C Bridge** dashboards, Osmium Silent Gear, Orb T4 | **Raid 1:** *Ancient Remnant* & *Netherite Monstrosity* | `12` |
-| **4 · Digital & Nuclear** | `3.0×` Mek Injection | **Refined Storage 2** *(Controller, Disks, Autocrafting, Local Wireless)* | **Mekanism Fission Reactor** *(+ Lua SCRAM scripts)*, Armored Jetpack, Netherite / Refined Glowstone gear, Orb T5 | **Raid 2:** *The Harbinger* & *Ender Guardian* | `20` |
-| **5 · Endgame & Capstone** | `4.5×` Mek Dissolution | **Digital Miner**, **Entangloporter**, RS2 Cross-Dim, Quantum Quarry | **Fusion Reactor**, **Antimatter SPS**, **Angel Ring** *(64 GP)*, **MekaSuit**, MAX Silent Gear, Orb T6 | **Raid 3:** *Ignis*, *The Leviathan*, *Maledictus* → **ProgTech Singularity** | `36` |
+| **0 Â· Primitive** | `1.0Ã—` Furnace<br>`1.2Ã—` Millstone *(opt.)* | Belts/chutes *(opt.)*, hoppers | Silent Gear basics + optional Create & **Neo Vitae** starters | Overworld & Dungeons & Taverns | `0` |
+| **1 Â· Early Automation** | `1.33Ã—` Create *(opt.)*<br>`1.5Ã—` **AA Crusher**<br>`1.8Ã—+` **Ender IO SAG Mill** | **Pretty Pipes**, **Ender IO Conduits**, Create *(opt.)* | Pick any path into Mekanism: **Actually Additions**, **Ender IO**, **Create** *(opt.)*, or **Neo Vitae** *(opt.)* | Early Dungeons & Nether Prep | `0` |
+| **2 Â· Basic Electric** | **`2.0Ã—` Mek Enrichment** | Mekanism Transporters, **QuarryPlus** *(visible frame)* | Mekanism Generators, **CC: Tweaked**, AA Empowerer *(opt.)*, Steel Silent Gear | Nether Structures *(first Reusable Blueprint)* | `6` |
+| **3 Â· Industrial & Magitech** | **`3.0Ã—` Mek Purification** | **Ender Quarry**, XU Transfer Nodes, Mining Turtles | Mekanism Jetpack, **CC:C Bridge** dashboards, Ender IO Vibrant/Octadic, Osmium Silent Gear | **Raid 1:** *Ancient Remnant* & *Netherite Monstrosity* | `12` |
+| **4 Â· Digital & Nuclear** | **`4.0Ã—` Mek Injection** | **Refined Storage 2** *(Controller, Disks, Autocrafting, Local Wireless)* | **Mekanism Fission Reactor** *(+ Lua SCRAM scripts)*, Armored Jetpack, Netherite / Refined Glowstone gear | **Raid 2:** *The Harbinger* & *Ender Guardian* | `20` |
+| **5 Â· Endgame & Capstone** | **`5.0Ã—` Mek Dissolution** *(~11Ã— w/ Fortune III)* | **Digital Miner**, **Entangloporter**, RS2 Cross-Dim, Quantum Quarry | **Fusion Reactor**, **Antimatter SPS**, **Angel Ring** *(64 GP)*, **MekaSuit**, MAX Silent Gear, Orb T6 | **Raid 3:** *Ignis*, *The Leviathan*, *Maledictus* â†’ **ProgTech Singularity** | `36` |
 
 ---
 
 ## Art Pack, Custom UI & Version Tracking
 
-ProgTech ships with a bespoke **PureBDcraft-inspired comic magitech** art pack (angular faceted geometry, 45°-mitered steel/brass frames, pentagon rivets, 135° lighting, and controlled comic palettes) plus single-source-of-truth version syncing from [`pack.toml`](pack.toml):
+ProgTech ships with a bespoke **PureBDcraft-inspired comic magitech** art pack (angular faceted geometry, 45Â°-mitered steel/brass frames, pentagon rivets, 135Â° lighting, and controlled comic palettes) plus single-source-of-truth version syncing from [`pack.toml`](pack.toml):
 
-- **Custom Launch & Loading Screens** — Styled NeoForge early-loading window and **Drippy Loading Screen** overlay featuring the ProgTech blueprint-vault backdrop, octagonal gear emblem, segmented cyan-to-violet energy progress bar, and live `ProgTech vX.Y.Z` loading progress.
-- **Custom Title Screen & Pause Badge** — **FancyMenu** main menu over the ProgTech workshop-to-reactor panorama with subtle parallax, custom chamfered PureBDcraft buttons, custom window title & taskbar icon, and a bottom-left version pill on the in-game pause menu.
-- **Live Version in Prism Launcher & In-Game** — `ProgTech.zip` bundles the custom ProgTech Prism icon (`progtech.png`) and [`progtech-launch.java`](progtech-launch.java), which automatically updates your Prism instance title/notes/icon after each Packwiz sync. In-game, the version appears on the launch screen, main menu, pause screen, window title, join banner, and `/progtech version`.
-- **Upgraded 128× Custom Item Art** — All 8 custom KubeJS items (Reusable Blueprint Seeds, Stabilized Tier Catalysts, Singularity Chassis, and The ProgTech Singularity) ship with PureBDcraft-compliant 128× PNG-8 textures.
+- **Custom Launch & Loading Screens** â€” Styled NeoForge early-loading window and **Drippy Loading Screen** overlay featuring the ProgTech blueprint-vault backdrop, octagonal gear emblem, segmented cyan-to-violet energy progress bar, and live `ProgTech vX.Y.Z` loading progress.
+- **Custom Title Screen & Pause Badge** â€” **FancyMenu** main menu over the ProgTech workshop-to-reactor panorama with subtle parallax, custom chamfered PureBDcraft buttons, custom window title & taskbar icon, and a bottom-left version pill on the in-game pause menu.
+- **Live Version in Prism Launcher & In-Game** â€” `ProgTech.zip` bundles the custom ProgTech Prism icon (`progtech.png`) and [`progtech-launch.java`](progtech-launch.java), which automatically updates your Prism instance title/notes/icon after each Packwiz sync. In-game, the version appears on the launch screen, main menu, pause screen, window title, join banner, and `/progtech version`.
+- **Upgraded 128Ã— Custom Item Art** â€” All 8 custom KubeJS items (Reusable Blueprint Seeds, Stabilized Tier Catalysts, Singularity Chassis, and The ProgTech Singularity) ship with PureBDcraft-compliant 128Ã— PNG-8 textures.
 
 ---
 
@@ -82,9 +81,9 @@ ProgTech ships with a bespoke **PureBDcraft-inspired comic magitech** art pack (
 - **Java 21** (required for Minecraft `1.21.1` + NeoForge `21.1.268`)
 - **6 GB RAM** allocated to Minecraft (minimum recommended)
 
-### Option 1: Prism Launcher *(Recommended — Auto-Updating)*
+### Option 1: Prism Launcher *(Recommended â€” Auto-Updating)*
 
-1. Open **Prism Launcher** and click **Add Instance → Import**.
+1. Open **Prism Launcher** and click **Add Instance â†’ Import**.
 2. Paste the CI-generated instance URL and click **OK**:
    ```text
    https://mikemoller.github.io/progtech/ProgTech.zip
@@ -92,9 +91,9 @@ ProgTech ships with a bespoke **PureBDcraft-inspired comic magitech** art pack (
 3. Click **Launch**!
 
 > [!TIP]
-> `ProgTech.zip` automatically configures Minecraft `1.21.1`, NeoForge `21.1.268`, 6 GB RAM, the custom **ProgTech** launcher icon, `packwiz-installer-bootstrap.jar`, and [`progtech-launch.java`](progtech-launch.java) pointing to `https://mikemoller.github.io/progtech/pack.toml`. Every time `main` updates, Prism syncs only changed mods, configs, quests, art, and KubeJS scripts — and refreshes your Prism instance version & icon — while leaving your worlds, keybinds, and resource packs untouched.
+> `ProgTech.zip` automatically configures Minecraft `1.21.1`, NeoForge `21.1.268`, 6 GB RAM, the custom **ProgTech** launcher icon, `packwiz-installer-bootstrap.jar`, and [`progtech-launch.java`](progtech-launch.java) pointing to `https://mikemoller.github.io/progtech/pack.toml`. Every time `main` updates, Prism syncs only changed mods, configs, quests, art, and KubeJS scripts â€” and refreshes your Prism instance version & icon â€” while leaving your worlds, keybinds, and resource packs untouched.
 >
-> *Upgrading an older Prism instance?* Either re-import `ProgTech.zip` (and copy over your `saves/`) or update your instance's **Settings → Custom Commands** to:
+> *Upgrading an older Prism instance?* Either re-import `ProgTech.zip` (and copy over your `saves/`) or update your instance's **Settings â†’ Custom Commands** to:
 > - **Pre-launch command:** `"$INST_JAVA" progtech-launch.java https://mikemoller.github.io/progtech/pack.toml`
 > - **Post-exit command:** `"$INST_JAVA" progtech-launch.java --sync-only`
 
@@ -104,7 +103,7 @@ Tagged releases publish a standalone `ProgTech-<version>.mrpack` on the [Release
 
 ### First-Join Co-op Tip
 
-When playing multiplayer, have everyone join **one shared FTB Team** (Inventory → FTB Teams icon in the top-left). Base claims, team force-loaded chunks, and quest unlocks are shared automatically, while item rewards stay **per-player** and **Lootr** keeps dungeon chests individual.
+When playing multiplayer, have everyone join **one shared FTB Team** (Inventory â†’ FTB Teams icon in the top-left). Base claims, team force-loaded chunks, and quest unlocks are shared automatically, while item rewards stay **per-player** and **Lootr** keeps dungeon chests individual.
 
 ---
 
@@ -130,9 +129,9 @@ For hosted panels (Pterodactyl, PebbleHost, etc.), run the included helper scrip
 ```
 
 Useful flags:
-- `-Local` — Sync from your local working tree via `packwiz serve` (for testing uncommitted changes).
-- `-Clean` — Wipe staging files before downloading fresh server jars.
-- `-SftpHost <host> -SftpPort <port> -SftpUser <user>` — Upload the generated zip directly over SFTP.
+- `-Local` â€” Sync from your local working tree via `packwiz serve` (for testing uncommitted changes).
+- `-Clean` â€” Wipe staging files before downloading fresh server jars.
+- `-SftpHost <host> -SftpPort <port> -SftpUser <user>` â€” Upload the generated zip directly over SFTP.
 
 ### Recommended Server Settings
 
@@ -148,35 +147,36 @@ Useful flags:
 
 ## Curated Modlist
 
-**69 pinned mods** (`54` server + client, `15` client-only) and **2 bundled client shaderpacks**.
+**70 pinned mods** (`55` server + client, `15` client-only) and **2 bundled client shaderpacks**.
 
 <details>
 <summary><strong>View full categorized mod breakdown</strong></summary>
 
 ### Tech & Automation (`both`)
-- **Create** + **Create Crafts & Additions** — Mechanical power, belts, sequenced assembly, SU↔FE bridge
-- **Mekanism** + **Mekanism Generators** — Core tech spine: ore processing, chemistry, jetpacks, Fission, Fusion, Antimatter SPS
-- **Actually Additions** (+ **Patchouli**) — Atomic Reconstructor & Empowerer woven into progression alongside utility blocks
-- **Additional Enchanted Miner / QuarryPlus** (+ **Scalable Cat's Force**) — Physical frame quarrying
-- **Excessive Utilities** — Heavily balanced/gated; keeps Angel Ring (64 GP), Ender/Quantum Quarry, Transfer Nodes, Cursed Earth, Drums, Trash Cans, Magnum Torch
-- **CC: Tweaked** + **Advanced Peripherals** + **CC:C Bridge** — Lua computers, turtles, Create & Refined Storage bridges
+- **Ender IO** â€” Classic single-block early tech: Stirling Generator, SAG Mill (`1.8Ã—+`), Alloy Smelter, Capacitors, Conduits
+- **Actually Additions** (+ **Patchouli**) â€” Atomic Reconstructor, Crusher (`1.5Ã—`), Powered Furnace, Empowerer, and utility blocks
+- **Mekanism** + **Mekanism Generators** â€” Core mid/late tech spine: `2Ã—â†’5Ã—` ore processing, chemistry, jetpacks, Fission, Fusion, Antimatter SPS
+- **Create** + **Create Crafts & Additions** â€” 100% optional mechanical path: belts, contraptions, `2Ã—` Sequenced Assembly catalyst bonus, SUâ†”FE bridge
+- **Additional Enchanted Miner / QuarryPlus** (+ **Scalable Cat's Force**) â€” Physical frame quarrying
+- **Excessive Utilities** â€” Heavily balanced/gated; keeps Angel Ring (64 GP), Ender/Quantum Quarry, Transfer Nodes, Cursed Earth, Drums, Trash Cans, Magnum Torch
+- **CC: Tweaked** + **Advanced Peripherals** + **CC:C Bridge** â€” Lua computers, turtles, Create & Refined Storage bridges
 
 ### Tools, Magic, Storage & Exploration (`both`)
-- **Silent Gear** (+ **Silent Lib**) — Modular tools & armor with custom raid materials (*Ancient Metal*, *Ignitium*, *Cursium*)
-- **Neo Vitae** — Blood Magic rewrite for 1.21.1 woven into tech tiers
-- **Pretty Pipes** — Visible glass-tube item logistics for early/mid game
+- **Silent Gear** (+ **Silent Lib**) â€” Modular tools & armor with custom raid materials (*Ancient Metal*, *Ignitium*, *Cursium*)
+- **Neo Vitae** â€” Blood Magic rewrite for 1.21.1 woven into tech tiers
+- **Pretty Pipes** â€” Visible glass-tube item logistics for early/mid game
 - **Sophisticated Storage** + **Sophisticated Backpacks** (+ **Sophisticated Core**)
-- **Refined Storage 2** + **Refined Storage - Mekanism Integration** — Tier 4+ digital storage & autocrafting
-- **L_Ender's Cataclysm** (+ **Curios API**, **Lionfish API**, **GeckoLib**) — Co-op raid bosses & progression blueprints
-- **Dungeons and Taverns** + **Lootr** — Overworld/Nether structures with per-player loot chests
+- **Refined Storage 2** + **Refined Storage - Mekanism Integration** â€” Tier 4+ digital storage & autocrafting
+- **L_Ender's Cataclysm** (+ **Curios API**, **Lionfish API**, **GeckoLib**) â€” Co-op raid bosses & progression blueprints
+- **Dungeons and Taverns** + **Lootr** â€” Overworld/Nether structures with per-player loot chests
 
 ### Quests, Progression & Quality of Life
 - **FTB Quests**, **FTB Chunks**, **FTB Teams**, **FTB Library**, **FTB XMod Compat**, **FTB Backups 3**, **Architectury API** (`both`)
 - **KubeJS** + **Rhino**, **Almost Unified**, **Polymorph**, **Jade** (`both`)
-- **EMI** + **JEI** (`both` — JEI runs alongside EMI for complete recipe visibility)
+- **EMI** + **JEI** (`both` â€” JEI runs alongside EMI for complete recipe visibility)
 - **Leaves Be Gone** (+ **Puzzles Lib**), **Client Sort** (+ **Cloth Config API**), **Enhanced Workbenches** *(Project Table & Crafting Station)*, **spark**, **Aaron**, **Kotlin for Forge**, **MezzConfig**, **Modonomicon** (`both`)
 - **Xaero's Minimap**, **Xaero's World Map**, **AppleSkin**, **Mouse Tweaks**, **Athena**, **Better Advanced Tooltips** (`client`)
-- **FancyMenu**, **Drippy Loading Screen**, **Konkrete**, **Melody** (`client` — custom launch screen, main menu, pause badge, window title & icon)
+- **FancyMenu**, **Drippy Loading Screen**, **Konkrete**, **Melody** (`client` â€” custom launch screen, main menu, pause badge, window title & icon)
 
 ### Performance & Rendering
 - **Lithium**, **FerriteCore**, **ModernFix** (`both`)
@@ -196,9 +196,9 @@ Two shaderpacks are included out of the box, and **Colorwheel** automatically en
 | Setting | Mid-Range / 6 GB VRAM GPU | High-End PC |
 | :--- | :--- | :--- |
 | **Shader** | **MakeUp - Ultra Fast 9.6b** *(Performance preset, Shadows Low/Off, volumetrics off)* | **Complementary Reimagined r5.10** *(set `RP Support = Basic`)* |
-| **Render Distance** | `8` chunks | `12–16` chunks |
-| **Simulation Distance** | `6–8` chunks | `8–12` chunks |
-| **Entity Distance** | `50–75%` | `100%` |
+| **Render Distance** | `8` chunks | `12â€“16` chunks |
+| **Simulation Distance** | `6â€“8` chunks | `8â€“12` chunks |
+| **Entity Distance** | `50â€“75%` | `100%` |
 | **Flywheel / Create** | **ON** *(handled automatically by Colorwheel)* | **ON** |
 | **Optional Resource Pack Res.** | `32x` *(avoid `64x` on 6 GB VRAM)* | `64x` or `128x` |
 
@@ -216,17 +216,17 @@ ProgTech plays great with default textures, and also works cleanly with **PureBD
 
 ```text
 ProgTech/
-├── pack.toml / index.toml          # Packwiz pack manifest & file index
-├── progtech-launch.java            # Cross-platform Prism pre-launch & icon/version sync wrapper
-├── DESIGN.md                       # Complete progression & balance blueprint
-├── docs/assets/                    # Public README & GitHub Pages PureBDcraft banner/emblem art
-├── mods/                           # 69 pinned packwiz mod descriptors (.pw.toml)
-├── shaderpacks/                    # Bundled client-only shader descriptors
-├── kubejs/                         # Custom items (128x PureBDcraft art), tier gates, ore curve & version cmd
-├── config/ & defaultconfigs/       # FancyMenu/Drippy screens, FTB Quests (8 chapters), Almost Unified & configs
-├── resourcepack-src/               # Art pack generator & optional Pretty Pipes PureBDcraft patch builder
-├── scripts/                        # Version sync, server zip builder & versioned release helper
-└── .github/workflows/publish.yml   # GitHub Pages auto-update endpoint, Prism zip & .mrpack releases
+â”œâ”€â”€ pack.toml / index.toml          # Packwiz pack manifest & file index
+â”œâ”€â”€ progtech-launch.java            # Cross-platform Prism pre-launch & icon/version sync wrapper
+â”œâ”€â”€ DESIGN.md                       # Complete progression & balance blueprint
+â”œâ”€â”€ docs/assets/                    # Public README & GitHub Pages PureBDcraft banner/emblem art
+â”œâ”€â”€ mods/                           # 70 pinned packwiz mod descriptors (.pw.toml)
+â”œâ”€â”€ shaderpacks/                    # Bundled client-only shader descriptors
+â”œâ”€â”€ kubejs/                         # Custom items (128x PureBDcraft art), tier gates, ore curve & version cmd
+â”œâ”€â”€ config/ & defaultconfigs/       # FancyMenu/Drippy screens, FTB Quests (8 chapters), Almost Unified & configs
+â”œâ”€â”€ resourcepack-src/               # Art pack generator & optional Pretty Pipes PureBDcraft patch builder
+â”œâ”€â”€ scripts/                        # Version sync, server zip builder & versioned release helper
+â””â”€â”€ .github/workflows/publish.yml   # GitHub Pages auto-update endpoint, Prism zip & .mrpack releases
 ```
 
 ### Local Development with `packwiz`

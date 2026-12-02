@@ -19,7 +19,7 @@ try {
   $packwiz = if (Get-Command packwiz -ErrorAction SilentlyContinue) { "packwiz" } else { "$env:USERPROFILE\.local\bin\packwiz.exe" }
   & $packwiz refresh
 
-  $commitMsg = if ($Message) { "Release v$Version: $Message" } else { "Release v$Version" }
+  $commitMsg = if ($Message) { "Release v${Version}: $Message" } else { "Release v$Version" }
   git add -A
   git commit -m $commitMsg
   git tag -a "v$Version" -m $commitMsg
