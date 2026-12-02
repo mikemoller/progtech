@@ -1,0 +1,233 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1796227200000
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+menu_background {
+  image_path = [source:local]/config/fancymenu/assets/progtech/title_bg.png
+  slide = false
+  repeat_texture = false
+  parallax = true
+  parallax_intensity = 0.015
+  invert_parallax = false
+  instance_identifier = progtech-title-bg-0001
+  background_type = image
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+# === HIDE VANILLA TITLE SCREEN CLUTTER ===
+
+element {
+  element_type = title_screen_logo
+  instance_identifier = minecraft_logo_widget
+  is_hidden = true
+}
+
+element {
+  element_type = title_screen_splash
+  instance_identifier = minecraft_splash_widget
+  is_hidden = true
+}
+
+element {
+  element_type = title_screen_branding
+  instance_identifier = minecraft_branding_widget
+  is_hidden = true
+}
+
+element {
+  element_type = title_screen_realms_notification
+  instance_identifier = minecraft_realms_notification_icons_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  is_hidden = true
+}
+
+# === PROGTECH COMIC WORDMARK LOGO ===
+
+element {
+  element_type = image
+  instance_identifier = progtech-title-logo-0001
+  source = [source:local]/config/fancymenu/assets/progtech/logo.png
+  repeat_texture = false
+  nine_slice_texture = false
+  anchor_point = top-centered
+  x = -143
+  y = 46
+  width = 286
+  height = 60
+  stay_on_screen = true
+  fade_in_v2 = first_time
+  fade_in_speed = 1.5
+}
+
+# === PUREBDCRAFT STYLED MENU BUTTONS ===
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  anchor_point = mid-centered
+  x = -100
+  y = -24
+  width = 200
+  height = 22
+  backgroundnormal = [source:local]/config/fancymenu/assets/progtech/btn_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/progtech/btn_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/progtech/btn_disabled.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 18
+  nine_slice_border_y = 8
+  is_hidden = false
+  stay_on_screen = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  anchor_point = mid-centered
+  x = -100
+  y = 2
+  width = 200
+  height = 22
+  backgroundnormal = [source:local]/config/fancymenu/assets/progtech/btn_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/progtech/btn_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/progtech/btn_disabled.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 18
+  nine_slice_border_y = 8
+  is_hidden = false
+  stay_on_screen = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = titlescreen_mods_button
+  anchor_point = mid-centered
+  x = -100
+  y = 28
+  width = 200
+  height = 22
+  backgroundnormal = [source:local]/config/fancymenu/assets/progtech/btn_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/progtech/btn_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/progtech/btn_disabled.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 18
+  nine_slice_border_y = 8
+  is_hidden = false
+  stay_on_screen = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  anchor_point = mid-centered
+  x = -100
+  y = 56
+  width = 97
+  height = 22
+  backgroundnormal = [source:local]/config/fancymenu/assets/progtech/btn_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/progtech/btn_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/progtech/btn_disabled.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 16
+  nine_slice_border_y = 8
+  is_hidden = false
+  stay_on_screen = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  anchor_point = mid-centered
+  x = 3
+  y = 56
+  width = 97
+  height = 22
+  backgroundnormal = [source:local]/config/fancymenu/assets/progtech/btn_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/progtech/btn_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/progtech/btn_disabled.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 16
+  nine_slice_border_y = 8
+  is_hidden = false
+  stay_on_screen = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  anchor_point = mid-centered
+  x = -126
+  y = 56
+  width = 22
+  height = 22
+  backgroundnormal = [source:local]/config/fancymenu/assets/progtech/btn_sq_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/progtech/btn_sq_hover.png
+  is_hidden = false
+  stay_on_screen = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  anchor_point = mid-centered
+  x = 104
+  y = 56
+  width = 22
+  height = 22
+  backgroundnormal = [source:local]/config/fancymenu/assets/progtech/btn_sq_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/progtech/btn_sq_hover.png
+  is_hidden = false
+  stay_on_screen = true
+}
+
+# === SYNCED MODPACK VERSION BAR (BOTTOM-CENTERED) ===
+
+element {
+  element_type = image
+  instance_identifier = progtech-version-pill-bg-0001
+  source = [source:local]/config/fancymenu/assets/progtech/badge_bg.png
+  repeat_texture = false
+  nine_slice_texture = true
+  nine_slice_texture_border_x = 14
+  nine_slice_texture_border_y = 8
+  anchor_point = bottom-centered
+  x = -170
+  y = -30
+  width = 340
+  height = 22
+  stay_on_screen = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = progtech-version-pill-text-0001
+  source = /config/fancymenu/assets/progtech/version_title.txt
+  source_mode = local
+  interactable = false
+  enable_scrolling = false
+  auto_line_wrapping = false
+  anchor_point = bottom-centered
+  x = -166
+  y = -25
+  width = 332
+  height = 16
+  stay_on_screen = true
+}

@@ -1,0 +1,110 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = drippy_loading_overlay
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1796227200000
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+menu_background {
+  image_path = [source:local]/config/fancymenu/assets/progtech/loading_bg.png
+  slide = false
+  repeat_texture = false
+  parallax = false
+  instance_identifier = progtech-loading-bg-0001
+  background_type = image
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+# === HIDE DEFAULT MOJANG LOGO & LOADING BAR ===
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mojang_logo
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = progress_bar
+  is_hidden = true
+}
+
+# === PROGTECH EMBLEM & WORDMARK ===
+
+element {
+  element_type = image
+  instance_identifier = progtech-loading-emblem-0001
+  source = [source:local]/config/fancymenu/assets/progtech/emblem.png
+  repeat_texture = false
+  nine_slice_texture = false
+  anchor_point = mid-centered
+  x = -36
+  y = -104
+  width = 72
+  height = 72
+  stay_on_screen = true
+}
+
+element {
+  element_type = image
+  instance_identifier = progtech-loading-logo-0001
+  source = [source:local]/config/fancymenu/assets/progtech/logo.png
+  repeat_texture = false
+  nine_slice_texture = false
+  anchor_point = mid-centered
+  x = -155
+  y = -22
+  width = 310
+  height = 65
+  stay_on_screen = true
+}
+
+# === PUREBDCRAFT SEGMENTED ENERGY LOADING BAR ===
+
+element {
+  element_type = progress_bar
+  instance_identifier = progtech-loading-bar-0001
+  background_texture = [source:local]/config/fancymenu/assets/progtech/loading_bar_bg.png
+  background_nine_slice = false
+  bar_texture = [source:local]/config/fancymenu/assets/progtech/loading_bar_fill.png
+  bar_nine_slice = false
+  direction = right
+  value_mode = percentage
+  progress_source = {"placeholder":"game_loading_progress"}
+  smooth_filling_animation = true
+  anchor_point = mid-centered
+  x = -160
+  y = 58
+  width = 320
+  height = 16
+  stay_on_screen = true
+}
+
+# === LIVE VERSION & LOADING PERCENTAGE ===
+
+element {
+  element_type = text_v2
+  instance_identifier = progtech-loading-version-0001
+  source = /config/fancymenu/assets/progtech/version_loading.txt
+  source_mode = local
+  interactable = false
+  enable_scrolling = false
+  auto_line_wrapping = false
+  anchor_point = mid-centered
+  x = -160
+  y = 82
+  width = 320
+  height = 18
+  stay_on_screen = true
+}

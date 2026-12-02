@@ -14,6 +14,8 @@ try {
   $updated = $packContent -replace '(?m)^version\s*=\s*"[^"]+"', "version = `"$Version`""
   [IO.File]::WriteAllText($packPath, $updated, (New-Object Text.UTF8Encoding($false)))
 
+  & (Join-Path $PSScriptRoot "sync-version.ps1") -Version $Version
+
   $packwiz = if (Get-Command packwiz -ErrorAction SilentlyContinue) { "packwiz" } else { "$env:USERPROFILE\.local\bin\packwiz.exe" }
   & $packwiz refresh
 

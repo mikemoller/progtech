@@ -1,0 +1,61 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = pause_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1796227200000
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+# === UNOBTRUSIVE IN-GAME PAUSE MENU VERSION BADGE (BOTTOM-LEFT) ===
+
+element {
+  element_type = image
+  instance_identifier = progtech-pause-pill-bg-0001
+  source = [source:local]/config/fancymenu/assets/progtech/badge_bg.png
+  repeat_texture = false
+  nine_slice_texture = true
+  nine_slice_texture_border_x = 12
+  nine_slice_texture_border_y = 6
+  anchor_point = bottom-left
+  x = 8
+  y = -28
+  width = 188
+  height = 22
+  stay_on_screen = true
+}
+
+element {
+  element_type = image
+  instance_identifier = progtech-pause-emblem-0001
+  source = [source:local]/config/fancymenu/assets/progtech/emblem.png
+  repeat_texture = false
+  nine_slice_texture = false
+  anchor_point = bottom-left
+  x = 13
+  y = -25
+  width = 16
+  height = 16
+  stay_on_screen = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = progtech-pause-version-0001
+  source = /config/fancymenu/assets/progtech/version_pause.txt
+  source_mode = local
+  interactable = false
+  enable_scrolling = false
+  auto_line_wrapping = false
+  anchor_point = bottom-left
+  x = 32
+  y = -23
+  width = 160
+  height = 16
+  stay_on_screen = true
+}

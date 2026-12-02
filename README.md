@@ -1,19 +1,27 @@
 <div align="center">
 
+<img src="docs/assets/banner.png" alt="ProgTech — 1.21.1 NeoForge Tech & Magitech Modpack" width="100%" />
+
+<br />
+
+<img src="docs/assets/icon.png" alt="ProgTech Emblem" width="76" />
+
 # ProgTech
 
 **A lean, tactile tech-and-magitech progression modpack for Minecraft 1.21.1 NeoForge**  
 *Built for solo play and small-group co-op — from hand-cranks and glass pipes to Fusion, Antimatter, and the ProgTech Singularity.*
 
+[![Version v0.1.0](https://img.shields.io/badge/Version-v0.1.0-C99D44?style=for-the-badge)](pack.toml)
 [![Minecraft 1.21.1](https://img.shields.io/badge/Minecraft-1.21.1-52A535?style=for-the-badge&logo=minecraft&logoColor=white)](https://www.minecraft.net/)
 [![NeoForge 21.1.268](https://img.shields.io/badge/NeoForge-21.1.268-D46A28?style=for-the-badge)](https://neoforged.net/)
 [![Java 21](https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white)](https://adoptium.net/)
-[![Mods 65](https://img.shields.io/badge/Mods-65%20(54%20both%20%7C%2011%20client)-6E56CF?style=for-the-badge)](#curated-modlist)
+[![Mods 69](https://img.shields.io/badge/Mods-69%20(54%20both%20%7C%2015%20client)-6E56CF?style=for-the-badge)](#curated-modlist)
 [![Packwiz](https://img.shields.io/badge/Managed%20with-packwiz-3B82F6?style=for-the-badge)](https://packwiz.infra.link/)
 [![Publish Packwiz](https://img.shields.io/github/actions/workflow/status/mikemoller/progtech/publish.yml?branch=main&style=for-the-badge&label=Pages%20%26%20CI)](https://github.com/mikemoller/progtech/actions/workflows/publish.yml)
 
 [Overview](#overview) •
 [Progression](#progression) •
+[Art Pack & Custom UI](#art-pack-custom-ui--version-tracking) •
 [Installation](#installation) •
 [Dedicated Server](#dedicated-server) •
 [Curated Modlist](#curated-modlist) •
@@ -26,7 +34,7 @@
 
 ## Overview
 
-**ProgTech** is a tightly curated **65-mod** progression pack focused on visible factory logistics, modular gear, Lua automation, and co-op boss raids — without kitchen-sink bloat or artificial grind multipliers.
+**ProgTech** is a tightly curated **69-mod** progression pack focused on visible factory logistics, modular gear, Lua automation, and co-op boss raids — without kitchen-sink bloat or artificial grind multipliers.
 
 - **Visible, Tactile Logistics** — Early invisible pipes and early wireless shortcuts are intentionally excluded. Move items visibly along **Create** belts, through **Pretty Pipes** glass tubes, and across **Mekanism** transporters before unlocking **Refined Storage 2** in Tier 4.
 - **Two-Way Tech & Magitech Weaving** — Custom **KubeJS** recipes weave **Create**, **Actually Additions** (Atomic Reconstructor & Empowerer), **Mekanism**, **Neo Vitae** (Blood Magic for 1.21.1), **CC: Tweaked**, and **Silent Gear** into one cohesive 6-tier progression.
@@ -35,7 +43,7 @@
   `1.0×` Furnace → `1.2×` Millstone → `1.33×` Create Crush + Wash → `1.5×` Mek Enrichment → `2.0×` Mek Purification → `3.0×` Mek Injection → `4.5×` Mek Dissolution.
 - **Guided 8-Chapter FTB Quests Book** — Team-shared unlocks with **per-player item rewards**, **Lootr** personal dungeon chests, a dedicated **Co-op Raid Board & Capstone** chapter, and automatic team **FTB Chunks** force-load unlocks (`0 → 6 → 12 → 20 → 36`) at tier milestones.
 - **Custom Silent Gear Raid Materials** — Adds **Ancient Metal**, **Ignitium**, and **Cursium** materials via datapack alongside Silent Gear's Brass, Steel, Osmium, Refined Glowstone, and Refined Obsidian.
-- **Lean & Performance-First** — Cleanly split into **54 shared** and **11 client-only** mods, shipping with **Sodium**, **Iris**, **Colorwheel** (Create Flywheel + shader support), **Lithium**, **FerriteCore**, **ModernFix**, **ImmediatelyFast**, and **Entity Culling**.
+- **Lean & Performance-First** — Cleanly split into **54 shared** and **15 client-only** mods, shipping with **Sodium**, **Iris**, **Colorwheel** (Create Flywheel + shader support), **Lithium**, **FerriteCore**, **ModernFix**, **ImmediatelyFast**, and **Entity Culling**.
 
 > [!NOTE]
 > Looking for the full game-design philosophy, recipe gates, and balance rationale? Read [DESIGN.md](DESIGN.md).
@@ -57,6 +65,17 @@ Progression spans **6 tiers** (**Tier 0 → Tier 5**) plus the endgame capstone 
 
 ---
 
+## Art Pack, Custom UI & Version Tracking
+
+ProgTech ships with a bespoke **PureBDcraft-inspired comic magitech** art pack (angular faceted geometry, 45°-mitered steel/brass frames, pentagon rivets, 135° lighting, and controlled comic palettes) plus single-source-of-truth version syncing from [`pack.toml`](pack.toml):
+
+- **Custom Launch & Loading Screens** — Styled NeoForge early-loading window and **Drippy Loading Screen** overlay featuring the ProgTech blueprint-vault backdrop, octagonal gear emblem, segmented cyan-to-violet energy progress bar, and live `ProgTech vX.Y.Z` loading progress.
+- **Custom Title Screen & Pause Badge** — **FancyMenu** main menu over the ProgTech workshop-to-reactor panorama with subtle parallax, custom chamfered PureBDcraft buttons, custom window title & taskbar icon, and a bottom-left version pill on the in-game pause menu.
+- **Live Version in Prism Launcher & In-Game** — `ProgTech.zip` bundles the custom ProgTech Prism icon (`progtech.png`) and [`progtech-launch.java`](progtech-launch.java), which automatically updates your Prism instance title/notes/icon after each Packwiz sync. In-game, the version appears on the launch screen, main menu, pause screen, window title, join banner, and `/progtech version`.
+- **Upgraded 128× Custom Item Art** — All 8 custom KubeJS items (Reusable Blueprint Seeds, Stabilized Tier Catalysts, Singularity Chassis, and The ProgTech Singularity) ship with PureBDcraft-compliant 128× PNG-8 textures.
+
+---
+
 ## Installation
 
 ### Prerequisites
@@ -73,7 +92,11 @@ Progression spans **6 tiers** (**Tier 0 → Tier 5**) plus the endgame capstone 
 3. Click **Launch**!
 
 > [!TIP]
-> `ProgTech.zip` automatically configures Minecraft `1.21.1`, NeoForge `21.1.268`, 6 GB RAM, `packwiz-installer-bootstrap.jar`, and a pre-launch auto-updater pointing to `https://mikemoller.github.io/progtech/pack.toml`. Every time `main` updates, Prism syncs only changed mods, configs, quests, and KubeJS scripts while leaving your worlds, keybinds, and resource packs untouched.
+> `ProgTech.zip` automatically configures Minecraft `1.21.1`, NeoForge `21.1.268`, 6 GB RAM, the custom **ProgTech** launcher icon, `packwiz-installer-bootstrap.jar`, and [`progtech-launch.java`](progtech-launch.java) pointing to `https://mikemoller.github.io/progtech/pack.toml`. Every time `main` updates, Prism syncs only changed mods, configs, quests, art, and KubeJS scripts — and refreshes your Prism instance version & icon — while leaving your worlds, keybinds, and resource packs untouched.
+>
+> *Upgrading an older Prism instance?* Either re-import `ProgTech.zip` (and copy over your `saves/`) or update your instance's **Settings → Custom Commands** to:
+> - **Pre-launch command:** `"$INST_JAVA" progtech-launch.java https://mikemoller.github.io/progtech/pack.toml`
+> - **Post-exit command:** `"$INST_JAVA" progtech-launch.java --sync-only`
 
 ### Option 2: Modrinth `.mrpack` *(Manual / Pinned Releases)*
 
@@ -87,7 +110,7 @@ When playing multiplayer, have everyone join **one shared FTB Team** (Inventory 
 
 ## Dedicated Server
 
-All mods and shaderpacks are strictly side-tagged (`both` vs `client`), so server syncs automatically exclude client-only mods (`Sodium`, `Iris`, `Colorwheel`, `Xaero's`, `AppleSkin`, `Mouse Tweaks`, `Athena`, `ImmediatelyFast`, `Entity Culling`, `Better Advanced Tooltips`) and shaders.
+All mods and shaderpacks are strictly side-tagged (`both` vs `client`), so server syncs automatically exclude client-only mods (`Sodium`, `Iris`, `Colorwheel`, `FancyMenu`, `Drippy Loading Screen`, `Konkrete`, `Melody`, `Xaero's`, `AppleSkin`, `Mouse Tweaks`, `Athena`, `ImmediatelyFast`, `Entity Culling`, `Better Advanced Tooltips`) and shaders.
 
 ### Option 1: Direct Sync via `packwiz-installer-bootstrap` *(Linux / macOS / Windows)*
 
@@ -125,7 +148,7 @@ Useful flags:
 
 ## Curated Modlist
 
-**65 pinned mods** (`54` server + client, `11` client-only) and **2 bundled client shaderpacks**.
+**69 pinned mods** (`54` server + client, `15` client-only) and **2 bundled client shaderpacks**.
 
 <details>
 <summary><strong>View full categorized mod breakdown</strong></summary>
@@ -153,6 +176,7 @@ Useful flags:
 - **EMI** + **JEI** (`both` — JEI runs alongside EMI for complete recipe visibility)
 - **Leaves Be Gone** (+ **Puzzles Lib**), **Client Sort** (+ **Cloth Config API**), **Enhanced Workbenches** *(Project Table & Crafting Station)*, **spark**, **Aaron**, **Kotlin for Forge**, **MezzConfig**, **Modonomicon** (`both`)
 - **Xaero's Minimap**, **Xaero's World Map**, **AppleSkin**, **Mouse Tweaks**, **Athena**, **Better Advanced Tooltips** (`client`)
+- **FancyMenu**, **Drippy Loading Screen**, **Konkrete**, **Melody** (`client` — custom launch screen, main menu, pause badge, window title & icon)
 
 ### Performance & Rendering
 - **Lithium**, **FerriteCore**, **ModernFix** (`both`)
@@ -193,13 +217,15 @@ ProgTech plays great with default textures, and also works cleanly with **PureBD
 ```text
 ProgTech/
 ├── pack.toml / index.toml          # Packwiz pack manifest & file index
+├── progtech-launch.java            # Cross-platform Prism pre-launch & icon/version sync wrapper
 ├── DESIGN.md                       # Complete progression & balance blueprint
-├── mods/                           # 65 pinned packwiz mod descriptors (.pw.toml)
+├── docs/assets/                    # Public README & GitHub Pages PureBDcraft banner/emblem art
+├── mods/                           # 69 pinned packwiz mod descriptors (.pw.toml)
 ├── shaderpacks/                    # Bundled client-only shader descriptors
-├── kubejs/                         # Custom items, tier gates, ore curve & Silent Gear raid materials
-├── config/ & defaultconfigs/       # FTB Quests (8 chapters), FTB Backups, Almost Unified & mod configs
-├── resourcepack-src/               # Optional PureBDcraft Pretty Pipes patch generator
-├── scripts/                        # Server zip builder & versioned release helper
+├── kubejs/                         # Custom items (128x PureBDcraft art), tier gates, ore curve & version cmd
+├── config/ & defaultconfigs/       # FancyMenu/Drippy screens, FTB Quests (8 chapters), Almost Unified & configs
+├── resourcepack-src/               # Art pack generator & optional Pretty Pipes PureBDcraft patch builder
+├── scripts/                        # Version sync, server zip builder & versioned release helper
 └── .github/workflows/publish.yml   # GitHub Pages auto-update endpoint, Prism zip & .mrpack releases
 ```
 
