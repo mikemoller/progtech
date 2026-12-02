@@ -10,6 +10,8 @@
 skills-lock.json
 .gitignore
 .packwizignore
+.env
+.env.*
 DESIGN.md
 README.md
 variants

@@ -71,6 +71,8 @@ To prevent boring boss/dungeon grinding while keeping factory automation meaning
 - **Jade** (`both` — server-side required for accurate FE/LP/SU/inventory tooltips!)
 - **EMI** + **JEI** (`both` — JEI runs headless under EMI to guarantee 100% mod recipe visibility)
 - **Leaves Be Gone** + **Puzzles Lib** (`both` — fast, performance-friendly leaf decay with modded tree compat)
+- **Client Sort** + **Cloth Config API** (`both` — middle-click & button inventory/container sorting, restock, and transfer; server-accelerated)
+- **Enhanced Workbenches** (`both` — RedPower 2–style Project Table with persistent grid + 2 rows of internal storage, plus Crafting Station; EMI integrated)
 - **spark** (`both`)
 - **Xaero's Minimap** + **Xaero's World Map** (`client`)
 - **AppleSkin**, **Mouse Tweaks**, **Athena** (`client`)

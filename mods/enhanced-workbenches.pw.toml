@@ -1,0 +1,13 @@
+name = "Enhanced Workbenches"
+filename = "enhanced_workbenches-neoforge-2.2+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/IhBYAM6m/versions/INTwy6Cc/enhanced_workbenches-neoforge-2.2%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "d79814896f0f57ca496aa153512fe53dc5634625eeac3d65e90fce06eb1f732e5ba5aad444482fb3f0d9df883b353737d373ade2d1d36f7e3bf6f4466114f5eb"
+
+[update]
+[update.modrinth]
+mod-id = "IhBYAM6m"
+version = "INTwy6Cc"

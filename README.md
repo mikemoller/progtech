@@ -8,7 +8,7 @@
 [![Minecraft 1.21.1](https://img.shields.io/badge/Minecraft-1.21.1-52A535?style=for-the-badge&logo=minecraft&logoColor=white)](https://www.minecraft.net/)
 [![NeoForge 21.1.268](https://img.shields.io/badge/NeoForge-21.1.268-D46A28?style=for-the-badge)](https://neoforged.net/)
 [![Java 21](https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=openjdk&logoColor=white)](https://adoptium.net/)
-[![Mods 62](https://img.shields.io/badge/Mods-62%20(51%20both%20%7C%2011%20client)-6E56CF?style=for-the-badge)](#curated-modlist)
+[![Mods 65](https://img.shields.io/badge/Mods-65%20(54%20both%20%7C%2011%20client)-6E56CF?style=for-the-badge)](#curated-modlist)
 [![Packwiz](https://img.shields.io/badge/Managed%20with-packwiz-3B82F6?style=for-the-badge)](https://packwiz.infra.link/)
 [![Publish Packwiz](https://img.shields.io/github/actions/workflow/status/mikemoller/progtech/publish.yml?branch=main&style=for-the-badge&label=Pages%20%26%20CI)](https://github.com/mikemoller/progtech/actions/workflows/publish.yml)
 
@@ -26,7 +26,7 @@
 
 ## Overview
 
-**ProgTech** is a tightly curated **62-mod** progression pack focused on visible factory logistics, modular gear, Lua automation, and co-op boss raids — without kitchen-sink bloat or artificial grind multipliers.
+**ProgTech** is a tightly curated **65-mod** progression pack focused on visible factory logistics, modular gear, Lua automation, and co-op boss raids — without kitchen-sink bloat or artificial grind multipliers.
 
 - **Visible, Tactile Logistics** — Early invisible pipes and early wireless shortcuts are intentionally excluded. Move items visibly along **Create** belts, through **Pretty Pipes** glass tubes, and across **Mekanism** transporters before unlocking **Refined Storage 2** in Tier 4.
 - **Two-Way Tech & Magitech Weaving** — Custom **KubeJS** recipes weave **Create**, **Actually Additions** (Atomic Reconstructor & Empowerer), **Mekanism**, **Neo Vitae** (Blood Magic for 1.21.1), **CC: Tweaked**, and **Silent Gear** into one cohesive 6-tier progression.
@@ -35,7 +35,7 @@
   `1.0×` Furnace → `1.2×` Millstone → `1.33×` Create Crush + Wash → `1.5×` Mek Enrichment → `2.0×` Mek Purification → `3.0×` Mek Injection → `4.5×` Mek Dissolution.
 - **Guided 8-Chapter FTB Quests Book** — Team-shared unlocks with **per-player item rewards**, **Lootr** personal dungeon chests, a dedicated **Co-op Raid Board & Capstone** chapter, and automatic team **FTB Chunks** force-load unlocks (`0 → 6 → 12 → 20 → 36`) at tier milestones.
 - **Custom Silent Gear Raid Materials** — Adds **Ancient Metal**, **Ignitium**, and **Cursium** materials via datapack alongside Silent Gear's Brass, Steel, Osmium, Refined Glowstone, and Refined Obsidian.
-- **Lean & Performance-First** — Cleanly split into **51 shared** and **11 client-only** mods, shipping with **Sodium**, **Iris**, **Colorwheel** (Create Flywheel + shader support), **Lithium**, **FerriteCore**, **ModernFix**, **ImmediatelyFast**, and **Entity Culling**.
+- **Lean & Performance-First** — Cleanly split into **54 shared** and **11 client-only** mods, shipping with **Sodium**, **Iris**, **Colorwheel** (Create Flywheel + shader support), **Lithium**, **FerriteCore**, **ModernFix**, **ImmediatelyFast**, and **Entity Culling**.
 
 > [!NOTE]
 > Looking for the full game-design philosophy, recipe gates, and balance rationale? Read [DESIGN.md](DESIGN.md).
@@ -125,7 +125,7 @@ Useful flags:
 
 ## Curated Modlist
 
-**62 pinned mods** (`51` server + client, `11` client-only) and **2 bundled client shaderpacks**.
+**65 pinned mods** (`54` server + client, `11` client-only) and **2 bundled client shaderpacks**.
 
 <details>
 <summary><strong>View full categorized mod breakdown</strong></summary>
@@ -151,7 +151,7 @@ Useful flags:
 - **FTB Quests**, **FTB Chunks**, **FTB Teams**, **FTB Library**, **FTB XMod Compat**, **FTB Backups 3**, **Architectury API** (`both`)
 - **KubeJS** + **Rhino**, **Almost Unified**, **Polymorph**, **Jade** (`both`)
 - **EMI** + **JEI** (`both` — JEI runs alongside EMI for complete recipe visibility)
-- **Leaves Be Gone** (+ **Puzzles Lib**), **spark**, **Aaron**, **Kotlin for Forge**, **MezzConfig**, **Modonomicon** (`both`)
+- **Leaves Be Gone** (+ **Puzzles Lib**), **Client Sort** (+ **Cloth Config API**), **Enhanced Workbenches** *(Project Table & Crafting Station)*, **spark**, **Aaron**, **Kotlin for Forge**, **MezzConfig**, **Modonomicon** (`both`)
 - **Xaero's Minimap**, **Xaero's World Map**, **AppleSkin**, **Mouse Tweaks**, **Athena**, **Better Advanced Tooltips** (`client`)
 
 ### Performance & Rendering
@@ -194,7 +194,7 @@ ProgTech plays great with default textures, and also works cleanly with **PureBD
 ProgTech/
 ├── pack.toml / index.toml          # Packwiz pack manifest & file index
 ├── DESIGN.md                       # Complete progression & balance blueprint
-├── mods/                           # 62 pinned packwiz mod descriptors (.pw.toml)
+├── mods/                           # 65 pinned packwiz mod descriptors (.pw.toml)
 ├── shaderpacks/                    # Bundled client-only shader descriptors
 ├── kubejs/                         # Custom items, tier gates, ore curve & Silent Gear raid materials
 ├── config/ & defaultconfigs/       # FTB Quests (8 chapters), FTB Backups, Almost Unified & mod configs

@@ -9,5 +9,10 @@ client-export/
 .claude/
 skills-lock.json
 *.log
+# Local secrets (SFTP credentials, etc.)
+.env
+.env.*
+!.env.example
+
 .DS_Store
 Thumbs.db
